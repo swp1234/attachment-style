@@ -391,6 +391,10 @@
       var meta = document.querySelector('meta[name="description"]');
       if (meta) meta.content = copy.description + ' ' + copy.boundary;
       if (currentResult && resultScreen.classList.contains('active')) renderResult(false);
+      document.querySelectorAll('#related-grid .related-card').forEach(function (card) {
+        var base = (card.getAttribute('href') || '').split('?')[0];
+        if (base) card.setAttribute('href', base + '?lang=' + encodeURIComponent(i18n.currentLang || 'en'));
+      });
     }
 
     function initTheme() {
@@ -574,6 +578,20 @@
         });
       } else fallbackCopy(url);
     });
+    var storyCardBtn = document.getElementById('story-card-btn');
+    if (storyCardBtn) {
+      storyCardBtn.addEventListener('click', function () {
+        if (!window.DopaBrainStoryCard) return;
+        window.DopaBrainStoryCard.downloadStoryCard({
+          slug: 'attachment-style',
+          lang: i18n.currentLang || 'en',
+          title: document.getElementById('reflection-title')?.textContent || 'Attachment Reflection',
+          verdict: document.getElementById('result-type')?.textContent || '',
+          subtitle: document.getElementById('result-desc')?.textContent || '',
+          quote: document.getElementById('result-advice')?.textContent || ''
+        });
+      });
+    }
 
     function fallbackCopy(url) {
       var input = document.createElement('textarea');
