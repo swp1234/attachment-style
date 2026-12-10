@@ -211,7 +211,7 @@
       }
     },
     avoidant: {
-      url: '/emotion-iceberg/',
+      url: '/hsp-test/',
       label: {
         en: 'Recommended next step', ko: '추천 다음 단계', zh: '推荐下一步', ja: 'おすすめの次の一歩',
         es: 'Siguiente paso recomendado', pt: 'Próximo passo recomendado', de: 'Empfohlener nächster Schritt', fr: 'Étape suivante recommandée',
@@ -223,9 +223,9 @@
         id: 'Kenali apa yang ada di balik tameng pelindung', tr: 'Koruyucu kalkanın altındakini adlandır', ru: 'Осознайте, что скрывается под защитным панцирем', hi: 'सुरक्षा कवच के नीचे छिपी भावनाओं को पहचानें'
       },
       action: {
-        en: 'Open Emotion Iceberg', ko: '감정 빙산 탐색하기', zh: '打开情绪冰山', ja: '感情の氷山を開く',
-        es: 'Abrir Iceberg de Emociones', pt: 'Abrir Iceberg das Emoções', de: 'Emotions-Eisberg öffnen', fr: 'Ouvrir l’Iceberg des émotions',
-        id: 'Buka Gunung Es Emosi', tr: 'Duygu Buzdağını Aç', ru: 'Открыть айсберг эмоций', hi: 'भावनाओं का हिमशैल खोलें'
+        en: 'Open HSP Test', ko: 'HSP 테스트 열기', zh: '打开 HSP 高敏感测试', ja: 'HSP診断を開く',
+        es: 'Abrir Test HSP', pt: 'Abrir Teste HSP', de: 'HSP-Test öffnen', fr: 'Ouvrir le test HSP',
+        id: 'Buka Tes HSP', tr: 'HSP Testini Aç', ru: 'Открыть тест HSP', hi: 'HSP टेस्ट खोलें'
       }
     },
     fearful: {
