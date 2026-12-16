@@ -1,4 +1,4 @@
-const CACHE_NAME = 'attachment-reflection-v8-bridge225';
+const CACHE_NAME = 'attachment-reflection-v9-bridge2027';
 const ASSETS = [
   '/attachment-style/',
   '/attachment-style/index.html',
