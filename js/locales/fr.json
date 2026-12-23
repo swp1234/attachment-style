@@ -214,7 +214,9 @@
     "title": "Découvrir d’autres tests",
     "stressCheck": "Test de Stress",
     "hspTest": "Test HSP",
-    "futureSelf": "Moi Futur"
+    "futureSelf": "Moi Futur",
+    "AnimalPersonalityName": "Test de Personnalité Animale",
+    "FutureSelfName": "10 Ans Plus Tard"
   },
   "engage": {
     "result1": "🛡️ Sécure -- Équilibré et confiant",
@@ -229,5 +231,10 @@
     "text1": "Ce test utilise des conversations par messages réalistes au lieu de questions traditionnelles. Vous chattez à travers 10 scénarios avec un partenaire virtuel, et vos réponses naturelles révèlent votre style d'attachement.",
     "heading2": "Comprendre la théorie de l'attachement",
     "text2": "La théorie de l'attachement, développée par John Bowlby et Mary Ainsworth, explique comment les premières expériences de lien façonnent les modèles relationnels adultes. Les quatre styles -- sécure, anxieux, évitant et craintif-évitant -- influencent la communication, la gestion des conflits et la recherche de proximité."
+  },
+  "curated": {
+    "badge": "LECTURES COUPLE & ATTACHEMENT",
+    "readPill": "Voir le Livre ↗",
+    "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
   }
 }

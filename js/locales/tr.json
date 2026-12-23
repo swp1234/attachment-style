@@ -214,7 +214,9 @@
     "title": "Daha fazla testi keşfet",
     "stressCheck": "Stres Testi",
     "hspTest": "HSP Hassasiyet Testi",
-    "futureSelf": "Gelecekteki Ben"
+    "futureSelf": "Gelecekteki Ben",
+    "AnimalPersonalityName": "Hayvan Kişilik Testi",
+    "FutureSelfName": "10 Yıl Sonra"
   },
   "engage": {
     "result1": "🛡️ Güvenli -- Dengeli ve Güvenilir",
@@ -229,5 +231,10 @@
     "text1": "Bu test, geleneksel soruların yerine gerçekçi mesaj konuşmaları kullanır. Sanal bir partnerle 10 senaryoda sohbet edersiniz ve doğal yanıt seçimleriniz bağlanma stilinizi ortaya koyar.",
     "heading2": "Bağlanma Teorisini Anlamak",
     "text2": "John Bowlby ve Mary Ainsworth tarafından geliştirilen bağlanma teorisi, erken bağ deneyimlerinin yetişkin ilişki kalıplarını nasıl şekillendirdiğini açıklar. Dört stil -- güvenli, kaygılı, kaçıngan ve korkulu-kaçıngan -- iletişimi, çatışma yönetimini ve yakınlık arayışını etkiler."
+  },
+  "curated": {
+    "badge": "İLİŞKİ & BAĞLANMA OKUMALARI",
+    "readPill": "Kitabı Gör ↗",
+    "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
   }
 }

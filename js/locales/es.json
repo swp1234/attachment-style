@@ -214,7 +214,9 @@
     "title": "Explora más reflexiones",
     "stressCheck": "Test de Estrés",
     "hspTest": "Test PAS (HSP)",
-    "futureSelf": "Mi Yo Futuro"
+    "futureSelf": "Mi Yo Futuro",
+    "AnimalPersonalityName": "Test de Personalidad Animal",
+    "FutureSelfName": "10 Años en el Futuro"
   },
   "engage": {
     "result1": "🛡️ Seguro -- Equilibrado y confiado",
@@ -229,5 +231,10 @@
     "text1": "Este test utiliza conversaciones de texto realistas en lugar de preguntas tradicionales. Chateas a través de 10 escenarios con un compañero virtual, y tus respuestas naturales revelan tu estilo de apego.",
     "heading2": "Entendiendo la teoría del apego",
     "text2": "La teoría del apego, desarrollada por John Bowlby y Mary Ainsworth, explica cómo las experiencias tempranas de vínculo moldean los patrones de relación adultos. Los cuatro estilos -- seguro, ansioso, evitativo y temeroso-evitativo -- influyen en la comunicación, el manejo de conflictos y la búsqueda de cercanía."
+  },
+  "curated": {
+    "badge": "LECTURAS SOBRE RELACIONES Y APEGO",
+    "readPill": "Ver Libro ↗",
+    "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
   }
 }

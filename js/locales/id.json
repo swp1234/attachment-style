@@ -214,7 +214,9 @@
     "title": "Jelajahi tes lainnya",
     "stressCheck": "Tes Stres",
     "hspTest": "Tes HSP",
-    "futureSelf": "Diri Masa Depan"
+    "futureSelf": "Diri Masa Depan",
+    "AnimalPersonalityName": "Tes Kepribadian Hewan",
+    "FutureSelfName": "10 Tahun Kemudian"
   },
   "engage": {
     "result1": "🛡️ Aman -- Seimbang & Percaya",
@@ -229,5 +231,10 @@
     "text1": "Tes ini menggunakan percakapan pesan teks yang realistis, bukan pertanyaan tradisional. Anda mengobrol melalui 10 skenario dengan pasangan virtual, dan pilihan respons alami Anda mengungkap gaya kelekatan Anda.",
     "heading2": "Memahami Teori Kelekatan",
     "text2": "Teori kelekatan yang dikembangkan oleh John Bowlby dan Mary Ainsworth menjelaskan bagaimana pengalaman ikatan awal membentuk pola hubungan dewasa. Empat gaya -- aman, cemas, menghindar, dan takut-menghindar -- memengaruhi komunikasi, penanganan konflik, dan pencarian kedekatan."
+  },
+  "curated": {
+    "badge": "BACAAN RELASI & KELEKATAN",
+    "readPill": "Lihat Buku ↗",
+    "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
   }
 }
