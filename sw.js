@@ -33,7 +33,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((cacheNames) =>
       Promise.all(
         cacheNames.map((cacheName) => {
-          if (cacheName !== CACHE_NAME) {
+          if ((cacheName.startsWith('attachment-reflection-') || cacheName.startsWith('attachment-style-')) && cacheName !== CACHE_NAME) {
             return caches.delete(cacheName);
           }
         })
