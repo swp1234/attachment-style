@@ -28,7 +28,7 @@
   --phone-bg: #1a1a2e;
   --phone-header-bg: rgba(26, 26, 46, 0.95);
   --bubble-incoming: rgba(255, 255, 255, 0.08);
-  --bubble-outgoing: linear-gradient(135deg, #D946EF, #a855f7);
+  --bubble-outgoing: linear-gradient(135deg, var(--t-accent, #D946EF), var(--t-accent, #a855f7));
   --reply-bg: rgba(255, 255, 255, 0.06);
   --reply-hover: rgba(217, 70, 239, 0.12);
   --radius: 16px;
@@ -280,7 +280,7 @@ body {
 .start-card h1 {
   font-size: 28px;
   font-weight: 800;
-  background: linear-gradient(135deg, var(--primary), #a855f7);
+  background: linear-gradient(135deg, var(--primary), var(--t-accent, #a855f7));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -345,7 +345,7 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary), #a855f7);
+  background: linear-gradient(135deg, var(--primary), var(--t-accent, #a855f7));
   color: #fff;
   box-shadow: 0 4px 20px var(--primary-glow);
 }
@@ -647,7 +647,7 @@ body {
 }
 
 .reply-btn.selected {
-  background: linear-gradient(135deg, var(--primary), #a855f7);
+  background: linear-gradient(135deg, var(--primary), var(--t-accent, #a855f7));
   color: #fff;
   border-color: var(--primary);
   transform: translateX(0);
@@ -699,7 +699,7 @@ body {
 .result-type {
   font-size: 28px;
   font-weight: 800;
-  background: linear-gradient(135deg, var(--primary), #a855f7);
+  background: linear-gradient(135deg, var(--primary), var(--t-accent, #a855f7));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
