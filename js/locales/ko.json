@@ -187,8 +187,7 @@
     "idealPartner": "이상적인 파트너",
     "advice": "연애 조언",
     "retake": "다시 채팅하기 💬",
-    "moreTests": "더 많은 테스트",
-    "percentileStat": "참가자의 <strong>{percent}%</strong>만이 당신과 같은 애착 유형입니다"
+    "moreTests": "더 많은 테스트"
   },
   "share": {
     "twitter": "문자 대화로 나의 애착 유형을 알아보세요!",
@@ -218,8 +217,7 @@
     "result1": "🛡️ 안정형 -- 균형 잡힌 신뢰형",
     "result2": "💓 불안형 -- 헌신적 & 민감형",
     "result3": "🏔️ 회피형 -- 독립적 & 신중형",
-    "result4": "🌪️ 공포형 -- 복합적 & 깊은 내면",
-    "socialProof": "2,400명 이상이 애착 유형을 발견했어요"
+    "result4": "🌪️ 공포형 -- 복합적 & 깊은 내면"
   },
   "about": {
     "toggle": "애착 유형 테스트 소개",

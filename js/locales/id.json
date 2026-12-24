@@ -100,7 +100,7 @@
         "a": "Tumbuh bareng, ke mana pun hidup bawa kita. Kita pasti bisa 😊",
         "b": "Aku TERUS mikirin masa depan kita. Semoga kita berhasil 🥺",
         "c": "Setahun? Jauh amat. Nikmatin aja yang sekarang.",
-        "d": "Pengen ngomong sesuatu yang penuh harapan tapi... takut jinx"
+        "d": "Pengen ngomong sesuatu yang penuh harapan tapi... takut malah bikin sial"
       }
     },
     "s9": {
@@ -110,17 +110,17 @@
         "a": "Oh itu? Cuma iseng. Kamu tau kamu satu-satunya buat aku 💛",
         "b": "Itu nggak ada apa-apa sumpah!! Aku unfollow sekarang 😫",
         "c": "Cuma medsos doang. Jangan kebanyakan mikir.",
-        "d": "Kamu bener, itu nggak sensitif... kamu marah sama aku? 😟"
+        "d": "Kamu bener, aku nggak peka... kamu marah sama aku? 😟"
       }
     },
     "s10": {
       "context": "Mau tidur",
       "partnerMsg": "Selamat malam! Mimpi indah 🌙💕 Nggak sabar ketemu besok!",
       "options": {
-        "a": "Selamat malam! 💛 Besok nggak bisa dateng lebih cepat!",
+        "a": "Selamat malam! 💛 Semoga besok cepat datang!",
         "b": "Selamat malam!! Chat aku DETIK pertama kamu bangun ya?? 🥰🥰",
         "c": "Malam 👋",
-        "d": "Malam... (pengen bilang betapa berartinya orang ini)"
+        "d": "Malam... (pengen bilang betapa berartinya orang ini, tapi nggak bisa)"
       }
     }
   },
@@ -187,8 +187,7 @@
     "idealPartner": "Pasangan Ideal",
     "advice": "Saran Cinta",
     "retake": "Chat Lagi 💬",
-    "moreTests": "Jelajahi tes lainnya",
-    "percentileStat": "Hanya <strong>{percent}%</strong> peserta yang memiliki gaya kelekatan seperti Anda"
+    "moreTests": "Jelajahi tes lainnya"
   },
   "share": {
     "twitter": "Temukan gaya kelekatanmu lewat percakapan chat!",
@@ -218,8 +217,7 @@
     "result1": "🛡️ Aman -- Seimbang & Percaya",
     "result2": "💓 Cemas -- Setia & Sensitif",
     "result3": "🏔️ Menghindar -- Mandiri & Berhati-hati",
-    "result4": "🌪️ Takut -- Kompleks & Mendalam",
-    "socialProof": "2.400+ orang menemukan gaya kelekatan mereka"
+    "result4": "🌪️ Takut -- Kompleks & Mendalam"
   },
   "about": {
     "toggle": "Tentang Tes Gaya Kelekatan",
@@ -231,7 +229,7 @@
   "curated": {
     "badge": "BACAAN RELASI & KELEKATAN",
     "readPill": "Lihat Buku ↗",
-    "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+    "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untukmu."
   },
   "v2": {
     "back": "Pesan sebelumnya",
@@ -253,7 +251,7 @@
     "close": "Tutup",
     "next": "Coba berikutnya",
     "looks": [
-      "Kamu menjawab yang ditanyakan, menyebut perasaanmu, dan memberi ruang bagi dia.",
+      "Kamu menjawab yang ditanyakan, menyebut perasaanmu, dan memberi ruang baginya.",
       "Kamu cepat membalas, cepat minta maaf, dan bertanya apakah semuanya masih baik.",
       "Kamu membalas singkat, cepat beralih, dan kembali ke urusanmu.",
       "Kamu ingin membalas dengan hangat, lalu ragu, melunakkannya, atau menghapusnya."
@@ -290,15 +288,15 @@
     },
     "stress_check": {
       "name": "Pemeriksa Tingkat Stres",
-      "line": "Ukur tingkat stres Anda"
+      "line": "Ukur tingkat stresmu"
     },
     "animal_personality": {
       "name": "Tes Kepribadian Hewan",
-      "line": "Temukan hewan batin Anda"
+      "line": "Temukan hewan di dalam dirimu"
     },
     "future_self": {
       "name": "10 Tahun Kemudian",
-      "line": "Temukan diri masa depan Anda"
+      "line": "Temukan dirimu di masa depan"
     }
   }
 }

@@ -5,8 +5,8 @@
   },
   "app": {
     "title": "Style d'attachement",
-    "subtitle": "Comment écris-tu vraiment à ton partenaire ?",
-    "description": "Tes habitudes de messagerie révèlent ton style d'attachement. Chatte à travers 10 scénarios réalistes pour découvrir le tien.",
+    "subtitle": "Comment écrivez-vous vraiment à votre partenaire ?",
+    "description": "Vos habitudes de messagerie révèlent votre style d'attachement. Répondez à 10 scénarios réalistes pour découvrir le vôtre.",
     "badge": "Simulateur de chat",
     "info1": "10 Chats",
     "info2": "~3 Min",
@@ -20,16 +20,16 @@
     "typing": "écrit...",
     "online": "en ligne",
     "scenario": "Chat",
-    "tapToReply": "Choisis ta réponse..."
+    "tapToReply": "Choisissez votre réponse..."
   },
   "scenarios": {
     "s1": {
-      "context": "3 heures depuis ton dernier message",
+      "context": "3 heures depuis votre dernier message",
       "partnerMsg": "Hey, je t'ai envoyé un message il y a 3 heures... tout va bien ? 😕",
       "options": {
-        "a": "Désolé(e) ! J'étais super occupé(e) au boulot. Quoi de neuf ? 😊",
-        "b": "OMG je suis tellement désolé(e) !! Je ne voulais pas t'ignorer 😭",
-        "c": "Ouais, j'ai vu. J'étais occupé(e) de mon côté.",
+        "a": "Pardon ! Journée de folie au boulot. Quoi de neuf ? 😊",
+        "b": "Oh non, je m'en veux tellement !! Je ne voulais pas t'ignorer 😭",
+        "c": "Ouais, j'ai vu. J'avais des trucs à faire.",
         "d": "Pardon... je voulais répondre mais je ne savais pas quoi dire"
       }
     },
@@ -44,8 +44,8 @@
       }
     },
     "s3": {
-      "context": "Message aléatoire l'après-midi",
-      "partnerMsg": "Je pensais à toi et je voulais te dire que je suis vraiment content(e) de t'avoir dans ma vie 💕",
+      "context": "Un message en plein après-midi",
+      "partnerMsg": "Je pensais à toi et je voulais te dire que c'est une vraie chance de t'avoir dans ma vie 💕",
       "options": {
         "a": "Ça me touche tellement 🥰 Je ressens la même chose pour toi !",
         "b": "Vraiment ?? Tu le penses vraiment ? 🥺 Tu promets ?",
@@ -65,22 +65,22 @@
     },
     "s5": {
       "context": "Le matin après une dispute",
-      "partnerMsg": "Je crois qu'on a dit tous les deux des choses qu'on ne pensait pas hier...",
+      "partnerMsg": "Je crois qu'hier, on a dit des choses qu'on ne pensait pas...",
       "options": {
         "a": "Tu as raison. On peut s'asseoir et en parler calmement ?",
-        "b": "T'es encore fâché(e) ? J'ai passé toute la nuit à y repenser 😔",
+        "b": "Tu m'en veux encore ? J'ai passé toute la nuit à y repenser 😔",
         "c": "Passons à autre chose. Ça sert à rien de ruminer.",
         "d": "Chaque dispute me donne l'impression que c'est la fin... j'arrive pas à gérer ça"
       }
     },
     "s6": {
       "context": "Message du soir",
-      "partnerMsg": "J'ai besoin d'un peu de temps seul(e) ce soir. Y'a rien, j'ai juste besoin de recharger 🔋",
+      "partnerMsg": "J'ai besoin d'un peu de temps pour moi ce soir. Y'a rien, faut juste que je recharge 🔋",
       "options": {
         "a": "Bien sûr ! Prends tout le temps qu'il te faut. Je suis là 😊",
-        "b": "J'ai fait quelque chose de mal ? T'es sûr(e) que t'es pas contrarié(e) ?",
+        "b": "J'ai fait quelque chose de mal ? Tu m'en veux, c'est ça ?",
         "c": "OK, j'allais justement proposer la même chose.",
-        "d": "D'accord... (mais et si il/elle commençait à prendre ses distances ?)"
+        "d": "D'accord... (et si c'était le début d'une prise de distance ?)"
       }
     },
     "s7": {
@@ -90,12 +90,12 @@
         "a": "Toujours. Dis-moi tout, je suis là pour toi 💛",
         "b": "Bien sûr !! Je viens tout de suite ?? J'annule tout !",
         "c": "OK, mais fais court s'il te plaît. J'ai aussi des trucs à gérer.",
-        "d": "Oui... je veux t'aider mais je suis pas sûr(e) de trouver les bons mots"
+        "d": "Oui... je veux t'aider mais j'ai peur de ne pas trouver les bons mots"
       }
     },
     "s8": {
       "context": "Conversation profonde",
-      "partnerMsg": "Question random mais... tu nous vois où dans un an ? 🤔",
+      "partnerMsg": "Rien à voir, mais... tu nous vois où dans un an ? 🤔",
       "options": {
         "a": "Grandir ensemble, où que la vie nous mène. On trouvera notre chemin 😊",
         "b": "Je pense à notre avenir TOUT le temps. J'espère tellement qu'on y arrivera 🥺",
@@ -110,7 +110,7 @@
         "a": "Oh ça ? C'est rien. Tu sais que t'es la seule personne qui compte pour moi 💛",
         "b": "C'était rien je te jure !! Je me désabonne tout de suite 😫",
         "c": "C'est juste les réseaux. Faut pas chercher plus loin.",
-        "d": "T'as raison, c'était pas malin... t'es fâché(e) contre moi ? 😟"
+        "d": "T'as raison, c'était pas malin... tu m'en veux ? 😟"
       }
     },
     "s10": {
@@ -186,9 +186,8 @@
     "keyTraits": "Traits clés",
     "idealPartner": "Partenaire idéal",
     "advice": "Conseil amoureux",
-    "retake": "Rechatter 💬",
-    "moreTests": "Découvrir plus de tests",
-    "percentileStat": "Seulement <strong>{percent}%</strong> des participants partagent votre style d'attachement"
+    "retake": "Refaire le chat 💬",
+    "moreTests": "Découvrir plus de tests"
   },
   "share": {
     "twitter": "Découvrez votre style d'attachement à travers des conversations par SMS !",
@@ -218,8 +217,7 @@
     "result1": "🛡️ Sécure -- Équilibré et confiant",
     "result2": "💓 Anxieux -- Dévoué et sensible",
     "result3": "🏔️ Évitant -- Indépendant et réservé",
-    "result4": "🌪️ Craintif -- Complexe et profond",
-    "socialProof": "2 400+ personnes ont découvert leur style d'attachement"
+    "result4": "🌪️ Craintif -- Complexe et profond"
   },
   "about": {
     "toggle": "À propos du test de style d'attachement",

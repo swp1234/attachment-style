@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Bağlanma Stili Testi | Mesaj Simülatörü",
-    "description": "Gerçekçi mesajlaşma senaryolarıyla bağlanma stilinizi keşfedin. Partnerinizin mesajlarına nasıl cevap veriyorsunuz?"
+    "description": "Gerçekçi mesajlaşma senaryolarıyla bağlanma stilini keşfet. Partnerinin mesajlarına nasıl cevap veriyorsun?"
   },
   "app": {
     "title": "Bağlanma Stili",
-    "subtitle": "Partnerinize gerçekten nasıl mesaj atıyorsunuz?",
-    "description": "Mesajlaşma alışkanlıklarınız bağlanma stilinizi ele veriyor. 10 gerçekçi senaryoyla kendinizi keşfedin.",
+    "subtitle": "Partnerine gerçekten nasıl mesaj atıyorsun?",
+    "description": "Mesajlaşma alışkanlıkların bağlanma stilini ele veriyor. 10 gerçekçi senaryoyla kendini keşfet.",
     "badge": "Mesaj Simülatörü",
     "info1": "10 Sohbet",
     "info2": "~3 Dk",
@@ -20,11 +20,11 @@
     "typing": "yazıyor...",
     "online": "çevrimiçi",
     "scenario": "Sohbet",
-    "tapToReply": "Cevabınızı seçin..."
+    "tapToReply": "Cevabını seç..."
   },
   "scenarios": {
     "s1": {
-      "context": "Son mesajınızın üzerinden 3 saat geçti",
+      "context": "Son mesajının üzerinden 3 saat geçti",
       "partnerMsg": "Selam, 3 saat önce yazmıştım... her şey yolunda mı? 😕",
       "options": {
         "a": "Pardon! İşte çok yoğundum. Ne oldu? 😊",
@@ -44,7 +44,7 @@
       }
     },
     "s3": {
-      "context": "Rastgele bir öğleden sonra mesajı",
+      "context": "Sıradan bir öğleden sonra mesajı",
       "partnerMsg": "Seni düşünüyordum ve hayatımda olduğun için ne kadar minnettar olduğumu söylemek istedim 💕",
       "options": {
         "a": "Bu çok anlamlı 🥰 Ben de senin için aynısını hissediyorum!",
@@ -70,7 +70,7 @@
         "a": "Haklısın. Oturup sakin sakin konuşabilir miyiz?",
         "b": "Hâlâ kızgın mısın? Bütün gece bunu düşündüm 😔",
         "c": "Hadi geçelim artık. Takılmanın bir faydası yok.",
-        "d": "Her kavga bitmek üzere gibi hissettiriyor... bununla baş edemiyorum"
+        "d": "Her kavgada bitecekmişiz gibi geliyor... buna dayanamıyorum"
       }
     },
     "s6": {
@@ -80,7 +80,7 @@
         "a": "Tabii ki! İhtiyacın kadar zaman al. Ben buradayım 😊",
         "b": "Yanlış bir şey mi yaptım? Kızgın olmadığından emin misin?",
         "c": "Olur, ben de aynısını önerecektim zaten.",
-        "d": "Tamam... (ama ya uzaklaşmaya mı başlıyor?)"
+        "d": "Tamam... (ama ya benden uzaklaşıyorsa?)"
       }
     },
     "s7": {
@@ -95,19 +95,19 @@
     },
     "s8": {
       "context": "Derin sohbet",
-      "partnerMsg": "Rastgele bir soru ama... bir yıl sonra bizi nerede görüyorsun? 🤔",
+      "partnerMsg": "Durup dururken bir soru ama... bir yıl sonra bizi nerede görüyorsun? 🤔",
       "options": {
-        "a": "Birlikte büyüyerek, hayat nereye götürürse. Hallederiz 😊",
-        "b": "Geleceğimizi SÜREKLI düşünüyorum. Başaracağımızı çok umuyorum 🥺",
+        "a": "Hayat nereye götürürse götürsün, birlikte büyüyor oluruz. Hallederiz 😊",
+        "b": "Geleceğimizi SÜREKLİ düşünüyorum. Başaracağımızı çok umuyorum 🥺",
         "c": "Bir yıl mı? Çok uzak. Şimdinin tadını çıkaralım.",
         "d": "Umutlu bir şey söylemek istiyorum ama... uğursuzluk getirmekten korkuyorum"
       }
     },
     "s9": {
       "context": "Sosyal medya anı",
-      "partnerMsg": "Eski sevgilinin fotoğraflarını beğendiğini fark ettim Instagram'da... 👀",
+      "partnerMsg": "Instagram'da eski sevgilinin fotoğraflarını beğendiğini fark ettim... 👀",
       "options": {
-        "a": "Ha o mu? Öylesine. Tek kişimin sen olduğunu biliyorsun 💛",
+        "a": "Ha o mu? Öylesine. Benim için tek kişi sensin, biliyorsun 💛",
         "b": "Hiçbir şey değildi yemin ederim!! Şu an takipten çıkıyorum 😫",
         "c": "Sadece sosyal medya. Fazla anlam yükleme.",
         "d": "Haklısın, düşüncesizlik ettim... bana kızgın mısın? 😟"
@@ -179,7 +179,7 @@
     }
   },
   "result": {
-    "yourStyle": "Bağlanma Stiliniz",
+    "yourStyle": "Bağlanma Stilin",
     "chatAnalysis": "Mesaj Kalıbı Analizi",
     "attachmentLevel": "Bağlanma Spektrumu",
     "secondaryType": "İkincil Stil",
@@ -187,8 +187,7 @@
     "idealPartner": "İdeal Partner",
     "advice": "Aşk Tavsiyesi",
     "retake": "Tekrar Mesajlaş 💬",
-    "moreTests": "Daha fazla test keşfet",
-    "percentileStat": "Katılımcıların sadece <strong>{percent}%</strong>'i sizinle aynı bağlanma stiline sahip"
+    "moreTests": "Daha fazla test keşfet"
   },
   "share": {
     "twitter": "Mesajlaşma senaryolarıyla bağlanma stilini keşfet!",
@@ -218,8 +217,7 @@
     "result1": "🛡️ Güvenli -- Dengeli ve Güvenilir",
     "result2": "💓 Kaygılı -- Sadık ve Hassas",
     "result3": "🏔️ Kaçıngan -- Bağımsız ve Temkinli",
-    "result4": "🌪️ Korkulu -- Karmaşık ve Derin",
-    "socialProof": "2.400+ kişi bağlanma stilini keşfetti"
+    "result4": "🌪️ Korkulu -- Karmaşık ve Derin"
   },
   "about": {
     "toggle": "Bağlanma Stili Testi Hakkında",
@@ -231,7 +229,7 @@
   "curated": {
     "badge": "İLİŞKİ & BAĞLANMA OKUMALARI",
     "readPill": "Kitabı Gör ↗",
-    "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+    "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Sana ek maliyeti yoktur."
   },
   "v2": {
     "back": "Önceki mesaj",
@@ -286,19 +284,19 @@
   "nextTests": {
     "hsp_test": {
       "name": "HSP Hassasiyet Testi",
-      "line": "Yüksek hassasiyetli misin?"
+      "line": "Çok duyarlı biri misin?"
     },
     "stress_check": {
       "name": "Stres Seviyesi Kontrolü",
-      "line": "Stres seviyenizi ölçün"
+      "line": "Stres seviyeni ölç"
     },
     "animal_personality": {
       "name": "Hayvan Kişilik Testi",
-      "line": "İç hayvanınızı bulun"
+      "line": "İçindeki hayvanı bul"
     },
     "future_self": {
       "name": "10 Yıl Sonra",
-      "line": "Gelecek öz-arketipi keşfedin"
+      "line": "Gelecekteki hâlini keşfet"
     }
   }
 }

@@ -44,7 +44,7 @@
       }
     },
     "s3": {
-      "context": "Zufällige Nachricht am Nachmittag",
+      "context": "Einfach so, am Nachmittag",
       "partnerMsg": "Ich hab gerade an dich gedacht und wollte sagen, wie froh ich bin, dass es dich gibt 💕",
       "options": {
         "a": "Das bedeutet mir so viel 🥰 Mir geht es genauso mit dir!",
@@ -58,7 +58,7 @@
       "partnerMsg": "Meine Freunde machen am Samstag was. Kommst du mit? 🎉",
       "options": {
         "a": "Klingt super! Wann soll ich da sein?",
-        "b": "Wer kommt denn noch? Kommt dein/e Ex auch? 👀",
+        "b": "Wer kommt denn noch? Auch eine alte Flamme von dir? 👀",
         "c": "Ich sag dir Bescheid. Hab vielleicht schon was anderes vor.",
         "d": "Ich will schon, aber... ich bin nicht so gut mit Gruppen. Können wir früh gehen?"
       }
@@ -80,7 +80,7 @@
         "a": "Natürlich! Nimm dir alle Zeit, die du brauchst. Ich bin da 😊",
         "b": "Hab ich was falsch gemacht? Bist du sicher, dass du nicht sauer bist?",
         "c": "Klar, wollte ich eh auch gerade vorschlagen.",
-        "d": "Okay... (aber was, wenn er/sie sich langsam zurückzieht?)"
+        "d": "Okay... (aber was, wenn das der Anfang vom Rückzug ist?)"
       }
     },
     "s7": {
@@ -95,7 +95,7 @@
     },
     "s8": {
       "context": "Tiefgründiges Gespräch",
-      "partnerMsg": "Zufällige Frage, aber... wo siehst du uns in einem Jahr? 🤔",
+      "partnerMsg": "Mal was ganz anderes... wo siehst du uns in einem Jahr? 🤔",
       "options": {
         "a": "Gemeinsam wachsen, egal wohin uns das Leben führt. Wir schaffen das 😊",
         "b": "Ich denke STÄNDIG an unsere Zukunft. Ich hoffe so sehr, dass wir es schaffen 🥺",
@@ -105,9 +105,9 @@
     },
     "s9": {
       "context": "Social-Media-Moment",
-      "partnerMsg": "Mir ist aufgefallen, dass du Fotos von deinem/r Ex auf Instagram geliked hast... 👀",
+      "partnerMsg": "Mir ist aufgefallen, dass du auf Instagram Fotos von deiner alten Flamme geliked hast... 👀",
       "options": {
-        "a": "Ach das? Nur beiläufig. Du weißt, du bist die/der Einzige für mich 💛",
+        "a": "Ach das? Das hat nichts zu bedeuten. Du weißt, für mich gibt's nur dich 💛",
         "b": "Das war nichts, ich schwör!! Ich entfolge sofort 😫",
         "c": "Es ist nur Social Media. Lies da nicht zu viel rein.",
         "d": "Du hast recht, das war gedankenlos... bist du sauer auf mich? 😟"
@@ -117,10 +117,10 @@
       "context": "Schlafenszeit",
       "partnerMsg": "Gute Nacht! Träum süß 🌙💕 Kann's kaum erwarten, dich morgen zu sehen!",
       "options": {
-        "a": "Gute Nacht! 💛 Morgen kann gar nicht schnell genug kommen!",
-        "b": "Gute Nacht!! Schreib mir SOFORT wenn du aufwachst, ja?? 🥰🥰",
+        "a": "Gute Nacht! 💛 Ich freu mich auf morgen!",
+        "b": "Gute Nacht!! Schreib mir SOFORT, wenn du aufwachst, ja?? 🥰🥰",
         "c": "Nacht 👋",
-        "d": "Nacht... (wünscht sich, sagen zu können, wie viel diese Person bedeutet)"
+        "d": "Nacht... (würde gern sagen, wie wichtig dieser Mensch ist)"
       }
     }
   },
@@ -187,8 +187,7 @@
     "idealPartner": "Idealer Partner",
     "advice": "Liebes-Tipp",
     "retake": "Nochmal chatten 💬",
-    "moreTests": "Weitere Tests entdecken",
-    "percentileStat": "Nur <strong>{percent}%</strong> der Teilnehmer teilen Ihren Bindungsstil"
+    "moreTests": "Weitere Tests entdecken"
   },
   "share": {
     "twitter": "Entdecke deinen Bindungsstil durch Textnachrichten!",
@@ -218,13 +217,12 @@
     "result1": "🛡️ Sicher -- Ausgeglichen und vertrauensvoll",
     "result2": "💓 Ängstlich -- Hingabevoll und sensibel",
     "result3": "🏔️ Vermeidend -- Unabhängig und zurückhaltend",
-    "result4": "🌪️ Ängstlich-vermeidend -- Komplex und tiefgründig",
-    "socialProof": "2.400+ Menschen haben ihren Bindungsstil entdeckt"
+    "result4": "🌪️ Ängstlich-vermeidend -- Komplex und tiefgründig"
   },
   "about": {
     "toggle": "Über den Bindungsstil-Test",
     "heading1": "So funktioniert der Chat-Simulator",
-    "text1": "Dieser Test verwendet realistische Textnachrichten-Gespräche anstelle traditioneller Fragen. Sie chatten durch 10 Szenarien mit einem virtuellen Partner, und Ihre natürlichen Antworten enthüllen Ihren Bindungsstil.",
+    "text1": "Dieser Test verwendet realistische Chat-Gespräche anstelle klassischer Fragen. Du chattest dich durch 10 Szenarien mit einem virtuellen Gegenüber, und deine spontanen Antworten zeigen deinen Bindungsstil.",
     "heading2": "Die Bindungstheorie verstehen",
     "text2": "Die Bindungstheorie, entwickelt von John Bowlby und Mary Ainsworth, erklärt, wie frühe Bindungserfahrungen erwachsene Beziehungsmuster formen. Die vier Stile -- sicher, ängstlich, vermeidend und ängstlich-vermeidend -- beeinflussen Kommunikation, Konfliktbewältigung und das Streben nach Nähe."
   },

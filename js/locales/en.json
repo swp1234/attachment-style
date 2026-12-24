@@ -187,8 +187,7 @@
     "idealPartner": "Ideal Partner",
     "advice": "Love Advice",
     "retake": "Chat Again 💬",
-    "moreTests": "Explore More Tests",
-    "percentileStat": "Only <strong>{percent}%</strong> of participants share your attachment style"
+    "moreTests": "Explore More Tests"
   },
   "share": {
     "twitter": "Discover your attachment style through text convos!",
@@ -218,8 +217,7 @@
     "result1": "🛡️ Secure -- Balanced & Trusting",
     "result2": "💓 Anxious -- Devoted & Sensitive",
     "result3": "🏔️ Avoidant -- Independent & Guarded",
-    "result4": "🌪️ Fearful -- Complex & Deep",
-    "socialProof": "2,400+ people discovered their attachment style"
+    "result4": "🌪️ Fearful -- Complex & Deep"
   },
   "about": {
     "toggle": "About the Attachment Style Test",

@@ -187,8 +187,7 @@
     "idealPartner": "Parceiro(a) Ideal",
     "advice": "Conselho Amoroso",
     "retake": "Conversar de Novo 💬",
-    "moreTests": "Explorar mais testes",
-    "percentileStat": "Apenas <strong>{percent}%</strong> dos participantes compartilham seu estilo de apego"
+    "moreTests": "Explorar mais testes"
   },
   "share": {
     "twitter": "Descubra seu estilo de apego através de conversas de texto!",
@@ -218,8 +217,7 @@
     "result1": "🛡️ Seguro -- Equilibrado e confiante",
     "result2": "💓 Ansioso -- Devotado e sensível",
     "result3": "🏔️ Evitativo -- Independente e reservado",
-    "result4": "🌪️ Medroso -- Complexo e profundo",
-    "socialProof": "2.400+ pessoas descobriram seu estilo de apego"
+    "result4": "🌪️ Medroso -- Complexo e profundo"
   },
   "about": {
     "toggle": "Sobre o teste de estilo de apego",
