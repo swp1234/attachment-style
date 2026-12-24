@@ -6,8 +6,8 @@
   var TYPING_DELAY = 140;
   var NEXT_SCENARIO_DELAY = 180;
   var TYPES = ['secure', 'anxious', 'avoidant', 'fearful'];
-  var ALLOWED_SOURCES = ['direct', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_board', 'red_flag_retirement'];
-  var ALLOWED_SURFACES = ['direct', 'intro_button', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_header', 'clarity_footer'];
+  var ALLOWED_SOURCES = ['direct', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_board', 'red_flag_retirement', 'blog_sticky_cta', 'blog_quick_check'];
+  var ALLOWED_SURFACES = ['direct', 'intro_button', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_header', 'clarity_footer', 'blog_sticky_cta', 'blog_quick_check'];
 
   var BASE_COPY = {
     badge: 'Private reflection',
