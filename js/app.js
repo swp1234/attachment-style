@@ -4,12 +4,8 @@
 
   var TOTAL_SCENARIOS = 10;
   var TYPING_DELAY = 140;
-  var REPLY_SHOW_DELAY = 60;
-  var NEXT_SCENARIO_DELAY = 80;
+  var NEXT_SCENARIO_DELAY = 180;
   var TYPES = ['secure', 'anxious', 'avoidant', 'fearful'];
-  var SCENARIO_MAP = Array.from({ length: TOTAL_SCENARIOS }, function () {
-    return TYPES.slice();
-  });
   var ALLOWED_SOURCES = ['direct', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_board', 'red_flag_retirement'];
   var ALLOWED_SURFACES = ['direct', 'intro_button', 'en_avoidant_guide_primary', 'fr_attachment_guide_primary', 'clarity_header', 'clarity_footer'];
 
@@ -189,90 +185,21 @@
     ru: ['Устойчивый и прямой', 'Ищущий подтверждения', 'Ищущий дистанции', 'Сближение и отступление'],
     hi: ['स्थिर और सीधी', 'भरोसा खोजने वाली', 'दूरी खोजने वाली', 'पास आना और पीछे हटना']
   };
-  var TYPE_SYMBOLS = ['◆', '○', '↔', '◇'];
-
-  var HERO_RECOMMENDATIONS = {
-    anxious: {
-      url: '/stress-check/',
-      label: {
-        en: 'Recommended next step', ko: '추천 다음 단계', zh: '推荐下一步', ja: 'おすすめの次の一歩',
-        es: 'Siguiente paso recomendado', pt: 'Próximo passo recomendado', de: 'Empfohlener nächster Schritt', fr: 'Étape suivante recommandée',
-        id: 'Langkah selanjutnya yang disarankan', tr: 'Önerilen sonraki adım', ru: 'Рекомендуемый следующий шаг', hi: 'अनुशंसित अगला कदम'
-      },
-      title: {
-        en: 'Explore somatic & relationship stress triggers', ko: '신체 및 관계 스트레스 요인 점검하기', zh: '了解身体与关系中的压力触发点', ja: '身体と関係性のストレス要因をチェック',
-        es: 'Explora los detonantes de estrés somático y vincular', pt: 'Explore os gatilhos de estresse somático e relacional', de: 'Erforsche somatische und Beziehungs-Stresstrigger', fr: 'Explorez vos déclencheurs de stress somatique et relationnel',
-        id: 'Jelajahi pemicu stres somatik & relasional', tr: 'Bedensel ve ilişkisel stres tetikleyicilerini keşfet', ru: 'Исследуйте телесные и отношенческие триггеры стресса', hi: 'शारीरिक और रिश्ते से जुड़े तनाव के कारणों को समझें'
-      },
-      action: {
-        en: 'Take Stress Check', ko: '스트레스 지수 측정하기', zh: '开始压力自测', ja: 'ストレス診断を受ける',
-        es: 'Hacer test de estrés', pt: 'Fazer teste de estresse', de: 'Stresstest starten', fr: 'Faire le test de stress',
-        id: 'Mulai Tes Stres', tr: 'Stres Testini Başlat', ru: 'Пройти тест на стресс', hi: 'तनाव टेस्ट शुरू करें'
-      }
-    },
-    avoidant: {
-      url: '/hsp-test/',
-      label: {
-        en: 'Recommended next step', ko: '추천 다음 단계', zh: '推荐下一步', ja: 'おすすめの次の一歩',
-        es: 'Siguiente paso recomendado', pt: 'Próximo passo recomendado', de: 'Empfohlener nächster Schritt', fr: 'Étape suivante recommandée',
-        id: 'Langkah selanjutnya yang disarankan', tr: 'Önerilen sonraki adım', ru: 'Рекомендуемый следующий шаг', hi: 'अनुशंसित अगला कदम'
-      },
-      title: {
-        en: 'Name what is under the protective shield', ko: '방어 반응 아래 숨은 감정 알아차리기', zh: '觉察保护外壳之下的真实感受', ja: '防御的な反応の奥にある感情に気づく',
-        es: 'Nombra lo que hay bajo el escudo protector', pt: 'Nomeie o que está sob o escudo protetor', de: 'Benenne, was unter dem Schutzschild liegt', fr: 'Nommez ce qui se cache sous votre bouclier protecteur',
-        id: 'Kenali apa yang ada di balik tameng pelindung', tr: 'Koruyucu kalkanın altındakini adlandır', ru: 'Осознайте, что скрывается под защитным панцирем', hi: 'सुरक्षा कवच के नीचे छिपी भावनाओं को पहचानें'
-      },
-      action: {
-        en: 'Open HSP Test', ko: 'HSP 테스트 열기', zh: '打开 HSP 高敏感测试', ja: 'HSP診断を開く',
-        es: 'Abrir Test HSP', pt: 'Abrir Teste HSP', de: 'HSP-Test öffnen', fr: 'Ouvrir le test HSP',
-        id: 'Buka Tes HSP', tr: 'HSP Testini Aç', ru: 'Открыть тест HSP', hi: 'HSP टेस्ट खोलें'
-      }
-    },
-    fearful: {
-      url: '/hsp-test/',
-      label: {
-        en: 'Recommended next step', ko: '추천 다음 단계', zh: '推荐下一步', ja: 'おすすめの次の一歩',
-        es: 'Siguiente paso recomendado', pt: 'Próximo passo recomendado', de: 'Empfohlener nächster Schritt', fr: 'Étape suivante recommandée',
-        id: 'Langkah selanjutnya yang disarankan', tr: 'Önerilen sonraki adım', ru: 'Рекомендуемый следующий шаг', hi: 'अनुशंसित अगला कदम'
-      },
-      title: {
-        en: 'Assess sensory & emotional sensitivity overload', ko: '감각 및 정서적 민감도와 과부하 점검하기', zh: '评估感官与情绪敏感度过载', ja: '感覚と感情の過負荷・繊細さをチェック',
-        es: 'Evalúa la sobrecarga sensorial y emocional', pt: 'Avalie a sobrecarga sensorial e emocional', de: 'Überprüfe sensorische und emotionale Reizüberflutung', fr: 'Évaluez la surcharge sensorielle et émotionnelle',
-        id: 'Periksa kepekaan sensorik & emosional berlebih', tr: 'Duyusal ve duygusal hassasiyet yükünü değerlendir', ru: 'Оцените сенсорную и эмоциональную перегрузку', hi: 'संवेदी और भावनात्मक संवेदनशीलता अधिभार का आकलन करें'
-      },
-      action: {
-        en: 'Take HSP Test', ko: 'HSP 민감성 테스트하기', zh: '开始高敏感测试', ja: 'HSP診断を受ける',
-        es: 'Hacer test PAS (HSP)', pt: 'Fazer teste PAS (HSP)', de: 'HSP-Test starten', fr: 'Faire le test HSP',
-        id: 'Mulai Tes HSP', tr: 'HSP Hassasiyet Testini Başlat', ru: 'Пройти тест на HSP', hi: 'HSP संवेदनशीलता टेस्ट शुरू करें'
-      }
-    },
-    secure: {
-      url: '/future-self/',
-      label: {
-        en: 'Recommended next step', ko: '추천 다음 단계', zh: '推荐下一步', ja: 'おすすめの次の一歩',
-        es: 'Siguiente paso recomendado', pt: 'Próximo passo recomendado', de: 'Empfohlener nächster Schritt', fr: 'Étape suivante recommandée',
-        id: 'Langkah selanjutnya yang disarankan', tr: 'Önerilen sonraki adım', ru: 'Рекомендуемый следующий шаг', hi: 'अनुशंसित अगला कदम'
-      },
-      title: {
-        en: 'Envision your trajectory & future alignment', ko: '앞으로의 삶의 궤적과 미래 방향성 설계하기', zh: '描绘未来生活轨迹与成长方向', ja: '未来の自分との調和と歩みを思い描く',
-        es: 'Visualiza tu trayectoria y alineación futura', pt: 'Visualize sua trajetória e alinhamento futuro', de: 'Entwirf deinen Lebensweg und Zukunftsausrichtung', fr: 'Visualisez votre trajectoire et vos aspirations futures',
-        id: 'Rancang arah hidup & keselarasan masa depan', tr: 'Gelecekteki yönünü ve uyumunu tasarla', ru: 'Спроектируйте траекторию и вектор будущего', hi: 'अपने भविष्य की दिशा और संतुलन की कल्पना करें'
-      },
-      action: {
-        en: 'Explore Future Self', ko: '미래의 나 만나보기', zh: '探索未来的自己', ja: '未来の自分を見つめる',
-        es: 'Explorar tu Yo Futuro', pt: 'Explorar seu Eu Futuro', de: 'Zukunfts-Ich erkunden', fr: 'Explorer votre Moi Futur',
-        id: 'Jelajahi Diri Masa Depan', tr: 'Gelecekteki Kendini Keşfet', ru: 'Узнать своё будущее Я', hi: 'अपने भविष्य के स्वरूप को जानें'
-      }
-    }
-  };
+  // The order on screen changes per message, so a position never gives the group away.
+  var ORDERS = [[2, 0, 3, 1], [1, 3, 0, 2], [3, 1, 2, 0], [0, 2, 1, 3], [1, 0, 3, 2], [3, 2, 0, 1], [2, 3, 1, 0], [0, 1, 2, 3], [3, 0, 2, 1], [1, 2, 3, 0]];
+  var KEYS = ['a', 'b', 'c', 'd'];
+  var LETTER = ['s', 'a', 'v', 'f'];
 
   try {
     await i18n.loadTranslations(i18n.currentLang);
     i18n.updateUI();
 
     var currentScenario = 0;
-    var scores = { secure: 0, anxious: 0, avoidant: 0, fearful: 0 };
-    var currentResult = null;
+    var answers = [];
+    var primary = -1;
+    var other = -1;
+    var openGroup = -1;
+    var sent = {};
     var isAnimating = false;
     var autoStartConsumed = false;
     var launch = getLaunchParams();
@@ -290,8 +217,6 @@
     var themeToggle = document.getElementById('theme-toggle');
     var langSelect = document.getElementById('lang-select');
     var retakeBtn = document.getElementById('retake-btn');
-    var shareCopy = document.getElementById('share-copy');
-    var primaryRelatedCta = document.getElementById('primary-related-cta');
     var aboutDetails = document.getElementById('about-details');
 
     function pick(value, allowed, fallback) {
@@ -322,6 +247,8 @@
     }
 
     function trackEvent(name, params) {
+      if (sent[name]) return;
+      sent[name] = true;
       var payload = params || {};
       if (typeof gtag === 'function') gtag('event', name, payload);
       else {
@@ -339,32 +266,8 @@
       if (node) node.textContent = value;
     }
 
-    function syncRelatedUrls() {
-      var lang = i18n.currentLang || 'en';
-      var relatedLinks = document.querySelectorAll('#related-grid .related-card');
-      Array.prototype.forEach.call(relatedLinks, function (link) {
-        var baseHref = link.getAttribute('href').split('?')[0];
-        link.setAttribute('href', baseHref + '?lang=' + encodeURIComponent(lang) + '&source=attachment_style');
-      });
-    }
-
-    function applyNextStepRecommendation(primaryType) {
-      var typeKey = primaryType || (currentResult && currentResult.primary) || 'anxious';
-      var rec = HERO_RECOMMENDATIONS[typeKey] || HERO_RECOMMENDATIONS.anxious;
-      var lang = i18n.currentLang || 'en';
-      var label = (rec.label && rec.label[lang]) || rec.label.en;
-      var title = (rec.title && rec.title[lang]) || rec.title.en;
-      var action = (rec.action && rec.action[lang]) || rec.action.en;
-
-      setText('next-step-label', label);
-      setText('next-step-title', title);
-      var cta = document.getElementById('primary-related-cta');
-      if (cta) {
-        cta.textContent = action;
-        cta.setAttribute('href', rec.url + '?lang=' + encodeURIComponent(lang) + '&source=attachment_style');
-        cta.setAttribute('data-related-key', typeKey);
-      }
-      syncRelatedUrls();
+    function names() {
+      return TYPE_NAMES[i18n.currentLang] || TYPE_NAMES.en;
     }
 
     function applyReflectionCopy() {
@@ -381,8 +284,6 @@
       setText('result-label', copy.resultLabel);
       setText('practice-heading', copy.practiceHeading);
       setText('result-boundary', copy.resultBoundary);
-      applyNextStepRecommendation((currentResult && currentResult.primary) || 'anxious');
-      setText('share-copy', copy.copy);
       setText('retake-btn', copy.retake);
       setText('about-toggle', copy.aboutToggle);
       setText('about-heading', copy.aboutHeading);
@@ -390,11 +291,10 @@
       document.title = copy.title + ' | DopaBrain';
       var meta = document.querySelector('meta[name="description"]');
       if (meta) meta.content = copy.description + ' ' + copy.boundary;
-      if (currentResult && resultScreen.classList.contains('active')) renderResult(false);
-      document.querySelectorAll('#related-grid .related-card').forEach(function (card) {
-        var base = (card.getAttribute('href') || '').split('?')[0];
-        if (base) card.setAttribute('href', base + '?lang=' + encodeURIComponent(i18n.currentLang || 'en'));
+      document.querySelectorAll('[data-next]').forEach(function (card) {
+        card.setAttribute('href', '/' + card.getAttribute('data-next') + '/?lang=' + encodeURIComponent(i18n.currentLang || 'en') + '&source=attachment_style');
       });
+      if (primary >= 0) renderResult();
     }
 
     function initTheme() {
@@ -405,49 +305,53 @@
     function showScreen(screen) {
       [startScreen, chatScreen, resultScreen].forEach(function (item) { item.classList.remove('active'); });
       screen.classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(0, 0);
     }
 
     function startReflection(surface) {
-      currentScenario = 0;
-      scores = { secure: 0, anxious: 0, avoidant: 0, fearful: 0 };
-      currentResult = null;
-      chatArea.innerHTML = '';
+      answers = [];
+      primary = -1;
+      isAnimating = false;
       trackEvent('attachment_reflection_start', Object.assign(eventContext(surface), { scenario_count: TOTAL_SCENARIOS }));
+      openScenario(0, true);
       showScreen(chatScreen);
-      renderScenario(0, false);
     }
 
-    function renderScenario(index, rerender) {
-      if (isAnimating && !rerender) return;
-      isAnimating = true;
-      var number = index + 1;
-      chatCounter.textContent = number + ' / ' + TOTAL_SCENARIOS;
-      replyOptions.innerHTML = '';
+    function line(index, part) {
+      return i18n.t('scenarios.s' + (index + 1) + '.' + part);
+    }
+
+    function addContext(index) {
+      var node = document.createElement('div');
+      node.className = 'chat-context';
+      var text = document.createElement('span');
+      text.textContent = line(index, 'context');
+      node.appendChild(text);
+      chatArea.appendChild(node);
+    }
+
+    // Each message is one history entry, so the phone's back button goes to the previous one.
+    function openScenario(index, push) {
+      if (push) history.pushState({ step: index }, '');
+      currentScenario = index;
+      chatCounter.textContent = (index + 1) + ' / ' + TOTAL_SCENARIOS;
       replyOptions.classList.add('hidden');
       replyHint.style.display = 'none';
-
-      if (rerender) {
+      chatArea.replaceChildren();
+      for (var i = 0; i < index; i += 1) {
+        addContext(i);
+        addBubble(line(i, 'partnerMsg'), 'incoming');
+        addBubble(line(i, 'options.' + KEYS[answers[i]]), 'outgoing');
+      }
+      addContext(index);
+      isAnimating = true;
+      showTypingIndicator();
+      window.clearTimeout(openScenario.timer);
+      openScenario.timer = window.setTimeout(function () {
+        removeTypingIndicator();
+        addBubble(line(index, 'partnerMsg'), 'incoming');
         showReplyOptions(index);
         isAnimating = false;
-        return;
-      }
-
-      var context = i18n.t('scenarios.s' + number + '.context');
-      var contextNode = document.createElement('div');
-      contextNode.className = 'chat-context';
-      var contextText = document.createElement('span');
-      contextText.textContent = context;
-      contextNode.appendChild(contextText);
-      chatArea.appendChild(contextNode);
-      showTypingIndicator();
-      window.setTimeout(function () {
-        removeTypingIndicator();
-        addBubble(i18n.t('scenarios.s' + number + '.partnerMsg'), 'incoming');
-        window.setTimeout(function () {
-          showReplyOptions(index);
-          isAnimating = false;
-        }, REPLY_SHOW_DELAY);
       }, TYPING_DELAY);
     }
 
@@ -476,64 +380,147 @@
     }
 
     function showReplyOptions(index) {
-      var number = index + 1;
-      ['a', 'b', 'c', 'd'].forEach(function (key) {
+      replyOptions.replaceChildren();
+      ORDERS[index].forEach(function (group) {
         var button = document.createElement('button');
-        button.className = 'reply-btn';
+        button.className = 'reply-btn' + (answers[index] === group ? ' selected' : '');
         button.type = 'button';
-        button.textContent = i18n.t('scenarios.s' + number + '.options.' + key);
-        button.addEventListener('click', function () { selectReply(index, key); });
+        button.textContent = line(index, 'options.' + KEYS[group]);
+        button.addEventListener('click', function () { selectReply(index, group, button); });
         replyOptions.appendChild(button);
       });
       replyHint.style.display = 'block';
       replyOptions.classList.remove('hidden');
+      scrollChat();
     }
 
-    function selectReply(index, key) {
+    function selectReply(index, group, button) {
       if (isAnimating) return;
       isAnimating = true;
-      var optionIndex = ['a', 'b', 'c', 'd'].indexOf(key);
-      scores[SCENARIO_MAP[index][optionIndex]] += 1;
-      var buttons = replyOptions.querySelectorAll('.reply-btn');
-      Array.prototype.forEach.call(buttons, function (button) { button.disabled = true; });
-      buttons[optionIndex].classList.add('selected');
+      answers[index] = group;
+      replyOptions.querySelectorAll('.reply-btn').forEach(function (b) { b.disabled = true; b.classList.toggle('selected', b === button); });
+      addBubble(button.textContent, 'outgoing');
       window.setTimeout(function () {
-        addBubble(i18n.t('scenarios.s' + (index + 1) + '.options.' + key), 'outgoing');
-        replyOptions.classList.add('hidden');
-        replyHint.style.display = 'none';
-        window.setTimeout(function () {
-          if (currentScenario < TOTAL_SCENARIOS - 1) {
-            currentScenario += 1;
-            isAnimating = false;
-            renderScenario(currentScenario, false);
-          } else {
-            currentResult = getResult();
-            showScreen(resultScreen);
-            renderResult(true);
-            isAnimating = false;
-          }
-        }, NEXT_SCENARIO_DELAY);
-      }, 100);
-    }
-
-    function getResult() {
-      var sorted = TYPES.slice().sort(function (a, b) { return scores[b] - scores[a]; });
-      return { primary: sorted[0] };
-    }
-
-    function renderResult(emitComplete) {
-      if (!currentResult) return;
-      var index = TYPES.indexOf(currentResult.primary);
-      var names = TYPE_NAMES[i18n.currentLang] || TYPE_NAMES.en;
-      var copy = localeCopy();
-      setText('result-emoji', TYPE_SYMBOLS[index]);
-      setText('result-type', names[index]);
-      setText('result-desc', copy.resultSummary);
-      setText('result-advice', copy.practice);
-      applyNextStepRecommendation(currentResult.primary);
-      if (emitComplete) {
+        isAnimating = false;
+        if (index < TOTAL_SCENARIOS - 1) { openScenario(index + 1, true); return; }
+        var count = counts();
+        primary = count.indexOf(Math.max.apply(null, count));
+        other = -1;
+        openGroup = primary;
+        history.pushState({ step: 'result' }, '');
+        renderResult();
+        showScreen(resultScreen);
         trackEvent('attachment_reflection_complete', Object.assign(eventContext(launch.surface), { scenario_count: TOTAL_SCENARIOS }));
+      }, NEXT_SCENARIO_DELAY);
+    }
+
+    function counts() {
+      return TYPES.map(function (_, group) { return answers.filter(function (a) { return a === group; }).length; });
+    }
+
+    // Groups that share the highest count are all named; nothing is picked for the person in a tie.
+    function top() {
+      var count = counts();
+      return count.map(function (n, group) { return n === count[primary] ? group : -1; }).filter(function (group) { return group >= 0; });
+    }
+    function title() {
+      return top().map(function (group) { return names()[group]; }).join(' + ');
+    }
+
+    function el(tag, className, text) {
+      var node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text) node.textContent = text;
+      return node;
+    }
+
+    // Two paper birds on a wire. The red one is the person answering; the space between them is the pattern.
+    function birds(group) {
+      function bird(x, y, look, body, wing) {
+        return '<g transform="translate(' + x + ' ' + y + ') scale(' + look + ' 1)"><path d="M-46 6L-78 -8L-70 14L-80 26L-40 24Z" fill="' + wing + '"/><path d="M-50 10Q-44 -44 6 -46Q50 -44 48 4Q44 44 0 44Q-40 42 -50 10Z" fill="' + body + '"/><path d="M-14 44Q-24 8 16 6Q46 8 42 22Q34 44 0 44Z" fill="#FBD9C8"/><path d="M-42 4Q-20 -14 4 6Q-4 32 -34 28Z" fill="' + wing + '"/><path d="M46 -18L70 -8L45 2Z" fill="#F0B43C"/><circle cx="24" cy="-18" r="11" fill="#fff"/><circle cx="27" cy="-17" r="5" fill="#3B0F1F"/></g><path d="M' + (x - 8) + ' ' + (y + 43) + 'v13M' + (x + 8) + ' ' + (y + 43) + 'v13" stroke="#3B0F1F" stroke-width="4"/>';
       }
+      var red = ['#C2183F', '#7E1230'], blue = ['#2C5FA8', '#1C3A6B'];
+      function heart(x, y, k, c) { return '<path transform="translate(' + x + ' ' + y + ') scale(' + k + ')" d="M0 8C-16 -4 -10 -16 0 -8C10 -16 16 -4 0 8Z" fill="' + c + '"/>'; }
+      function note(x, y, c) { return '<rect x="' + x + '" y="' + y + '" width="46" height="30" rx="6" fill="#fff" stroke="' + c + '" stroke-width="3"/><path d="M' + (x + 10) + ' ' + (y + 12) + 'h26M' + (x + 10) + ' ' + (y + 20) + 'h16" stroke="' + c + '" stroke-width="3" stroke-linecap="round"/>'; }
+      var body = [
+        heart(200, 38, 1.6, '#C2183F') + bird(140, 126, 1, red[0], red[1]) + bird(262, 126, -1, blue[0], blue[1]),
+        note(116, 18, '#C2183F') + note(172, 38, '#C2183F') + note(226, 16, '#C2183F') + bird(150, 126, 1, red[0], red[1]) + bird(318, 126, -1, blue[0], blue[1]),
+        note(188, 60, '#2C5FA8') + bird(92, 126, -1, red[0], red[1]) + bird(312, 126, -1, blue[0], blue[1]),
+        '<path d="M168 62q34 -40 66 -8m0 0l-3 -17m3 17l-17 0M236 92q-28 24 -56 4m0 0l4 16m-4 -16l16 -2" fill="none" stroke="#C2183F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>' + bird(108, 126, 1, red[0], red[1]) + bird(306, 126, -1, blue[0], blue[1])
+      ][group];
+      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210"><rect width="400" height="210" fill="#F9D3DA"/><path d="M0 178Q200 190 400 178" fill="none" stroke="#3B0F1F" stroke-width="4"/>' + body + '</svg>';
+    }
+
+    function renderResult() {
+      var copy = localeCopy();
+      var count = counts();
+      var picture = document.getElementById('result-picture');
+      picture.innerHTML = birds(primary);
+      picture.firstChild.setAttribute('aria-hidden', 'true');
+      setText('result-type', title());
+      setText('result-desc', copy.resultSummary);
+      setText('result-need', i18n.t('v2.needs.' + primary));
+      setText('result-look', top().slice(0, 2).map(function (group) { return i18n.t('v2.looks.' + group); }).join(' '));
+      setText('result-say', i18n.t('v2.says.' + primary));
+      setText('result-advice', copy.practice);
+      renderCounts(count);
+      renderPair();
+      renderReplies();
+    }
+
+    function renderCounts(count) {
+      var box = document.getElementById('result-counts');
+      box.replaceChildren.apply(box, TYPES.map(function (_, group) {
+        var item = el('li');
+        var button = el('button', 'count-row');
+        button.type = 'button';
+        button.setAttribute('aria-expanded', String(openGroup === group));
+        var bar = el('span', 'count-bar');
+        bar.appendChild(el('span')).style.width = (count[group] * 10) + '%';
+        button.append(el('span', 'count-name', names()[group]), el('strong', '', count[group] + ' / ' + TOTAL_SCENARIOS), bar);
+        button.addEventListener('click', function () {
+          openGroup = openGroup === group ? -1 : group;
+          renderCounts(count);
+          box.children[group].firstChild.focus({ preventScroll: true });
+        });
+        item.appendChild(button);
+        if (openGroup === group) item.appendChild(el('p', 'count-text', i18n.t('v2.looks.' + group)));
+        return item;
+      }));
+    }
+
+    function renderPair() {
+      var box = document.getElementById('pair-options');
+      box.replaceChildren.apply(box, TYPES.map(function (_, group) {
+        var button = el('button', 'pair-btn', names()[group]);
+        button.type = 'button';
+        button.setAttribute('aria-pressed', String(other === group));
+        button.addEventListener('click', function () {
+          other = group;
+          trackEvent('attachment_reflection_pair', eventContext('direct'));
+          renderPair();
+          box.children[group].focus({ preventScroll: true });
+        });
+        return button;
+      }));
+      var out = document.getElementById('pair-result');
+      out.replaceChildren();
+      if (other < 0) return;
+      out.append(el('p', 'pair-main', i18n.t('v2.pairs.' + LETTER[Math.min(primary, other)] + LETTER[Math.max(primary, other)])), el('h3', '', i18n.t('v2.theyNeed')), el('p', '', i18n.t('v2.needs.' + other)));
+    }
+
+    function renderReplies() {
+      var box = document.getElementById('replies-list');
+      box.replaceChildren.apply(box, answers.map(function (group, i) {
+        var item = el('li');
+        item.append(el('span', 'reply-context', line(i, 'context')), el('p', 'reply-them', line(i, 'partnerMsg')), el('p', 'reply-mine', line(i, 'options.' + KEYS[group])));
+        if (group !== 0) {
+          var steady = el('p', 'reply-steady');
+          steady.append(el('strong', '', i18n.t('v2.steady')), document.createTextNode(line(i, 'options.a')));
+          item.appendChild(steady);
+        }
+        return item;
+      }));
     }
 
     function scrollChat() {
@@ -546,9 +533,75 @@
       return url.toString();
     }
 
-    function copied() {
-      showToast(localeCopy().copied);
-      trackEvent('attachment_reflection_share', Object.assign(eventContext('direct'), { method: 'copy' }));
+    function copyText(text, done) {
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text, done); });
+      else fallbackCopy(text, done);
+    }
+
+    // The message and the address are the same for everyone; neither carries an answer.
+    function sendTest() {
+      var copy = localeCopy();
+      var text = copy.title + ': ' + copy.description;
+      function done(method) { trackEvent('attachment_reflection_share', Object.assign(eventContext('direct'), { method: method })); }
+      if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+        navigator.share({ text: text, url: neutralShareUrl() }).then(function () { done('native'); }).catch(function () {});
+        return;
+      }
+      copyText(text + ' ' + neutralShareUrl(), function () { showToast(copy.copied); done('copy'); });
+    }
+
+    function wrap(ctx, text, width) {
+      var parts = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? Array.from(text) : text.split(/(?<= )/);
+      var lines = [''];
+      parts.forEach(function (part) {
+        var next = lines[lines.length - 1] + part;
+        if (ctx.measureText(next.trimEnd()).width > width && lines[lines.length - 1]) lines.push(part);
+        else lines[lines.length - 1] = next;
+      });
+      return lines.map(function (l) { return l.trim(); });
+    }
+
+    async function saveCard() {
+      try {
+        var canvas = document.createElement('canvas');
+        canvas.width = 1080; canvas.height = 1350;
+        var x = canvas.getContext('2d');
+        x.fillStyle = '#FBE3E7'; x.fillRect(0, 0, 1080, 1350);
+        for (var i = -2; i < 30; i += 1) {
+          x.fillStyle = i % 2 ? '#2C5FA8' : '#C2183F';
+          [0, 1322].forEach(function (y) { x.beginPath(); x.moveTo(i * 44 + 14, y); x.lineTo(i * 44 + 38, y); x.lineTo(i * 44 + 24, y + 28); x.lineTo(i * 44, y + 28); x.fill(); });
+        }
+        x.fillStyle = '#fff'; x.fillRect(60, 80, 960, 1190);
+        var image = new Image();
+        image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(birds(primary));
+        await image.decode();
+        x.drawImage(image, 84, 104, 912, 479);
+        x.fillStyle = '#A81236'; x.font = '700 32px system-ui, sans-serif'; x.fillText(localeCopy().title, 104, 660, 870);
+        x.fillStyle = '#3B0F1F'; x.font = '800 60px "Gowun Batang", Georgia, "Noto Serif", serif';
+        var y = 740;
+        wrap(x, title(), 870).slice(0, 2).forEach(function (l) { x.fillText(l, 104, y); y += 72; });
+        y += 16;
+        counts().forEach(function (n, group) {
+          x.fillStyle = '#54283A'; x.font = '600 28px system-ui, sans-serif';
+          x.fillText(names()[group], 104, y, 420); x.fillText(n + ' / 10', 900, y);
+          x.fillStyle = '#F2C4CB'; x.fillRect(540, y - 22, 330, 24);
+          x.fillStyle = n === counts()[primary] ? '#C2183F' : '#2C5FA8'; x.fillRect(540, y - 22, 33 * n, 24);
+          y += 50;
+        });
+        y += 22; x.fillStyle = '#54283A'; x.font = '400 32px system-ui, sans-serif';
+        wrap(x, i18n.t('v2.looks.' + primary), 870).slice(0, 3).forEach(function (l) { x.fillText(l, 104, y); y += 46; });
+        x.fillStyle = '#A81236'; x.font = '700 34px system-ui, sans-serif'; x.fillText('dopabrain.com/attachment-style', 104, 1236);
+        var url = canvas.toDataURL('image/png');
+        trackEvent('attachment_reflection_card', eventContext('direct'));
+        if (!window.matchMedia('(pointer: coarse)').matches) {
+          var a = document.createElement('a');
+          a.href = url; a.download = 'attachment-reflection.png'; a.click();
+          return;
+        }
+        document.getElementById('card-image').src = url;
+        document.getElementById('card-image').alt = title();
+        document.getElementById('card-dialog').showModal();
+      } catch (error) { console.warn('card', error); }
     }
 
     function showToast(message) {
@@ -570,66 +623,42 @@
       trackEvent('attachment_reflection_restart', eventContext('direct'));
       showScreen(startScreen);
     });
-    shareCopy.addEventListener('click', function () {
-      var url = neutralShareUrl();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(copied).catch(function () {
-          fallbackCopy(url);
-        });
-      } else fallbackCopy(url);
+    document.getElementById('chat-back').addEventListener('click', function () { if (!isAnimating) history.back(); });
+    window.addEventListener('popstate', function (event) {
+      var step = event.state && event.state.step;
+      if (step === 'result' && primary >= 0) { showScreen(resultScreen); return; }
+      if (typeof step === 'number' && answers.length >= step) { showScreen(chatScreen); openScenario(step, false); return; }
+      window.clearTimeout(openScenario.timer);
+      showScreen(startScreen);
     });
-    var storyCardBtn = document.getElementById('story-card-btn');
-    if (storyCardBtn) {
-      storyCardBtn.addEventListener('click', function () {
-        if (!window.DopaBrainStoryCard) return;
-        window.DopaBrainStoryCard.downloadStoryCard({
-          slug: 'attachment-style',
-          lang: i18n.currentLang || 'en',
-          title: document.getElementById('reflection-title')?.textContent || 'Attachment Reflection',
-          verdict: document.getElementById('result-type')?.textContent || '',
-          subtitle: document.getElementById('result-desc')?.textContent || '',
-          quote: document.getElementById('result-advice')?.textContent || ''
-        });
+    document.querySelectorAll('[data-send]').forEach(function (button) { button.addEventListener('click', sendTest); });
+    document.getElementById('save-card').addEventListener('click', saveCard);
+    document.getElementById('card-close').addEventListener('click', function () { document.getElementById('card-dialog').close(); });
+    document.getElementById('copy-say').addEventListener('click', function () {
+      copyText(document.getElementById('result-say').textContent, function () {
+        showToast('✓');
+        trackEvent('attachment_reflection_phrase', eventContext('direct'));
       });
-    }
+    });
+    document.getElementById('replies').addEventListener('toggle', function () { trackEvent('attachment_reflection_replies', eventContext('direct')); });
 
-    function fallbackCopy(url) {
+    function fallbackCopy(text, done) {
       var input = document.createElement('textarea');
-      input.value = url;
+      input.value = text;
       input.setAttribute('readonly', '');
       document.body.appendChild(input);
       input.select();
       var success = false;
       try { success = document.execCommand('copy'); } catch (error) { success = false; }
       input.remove();
-      if (success) copied();
+      if (success) done();
     }
 
-    primaryRelatedCta.addEventListener('click', function () {
-      var targetSlug = primaryRelatedCta.getAttribute('href') || 'related';
-      trackEvent('attachment_reflection_related_click', Object.assign(eventContext('direct'), { target_slug: targetSlug, is_hero: true }));
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'content_cta_click', {
-          event_category: 'engagement',
-          page_path: location.pathname,
-          target_url: primaryRelatedCta.href,
-          link_id: 'attachment_style_primary_cta'
-        });
-      }
-    });
-    var relatedCards = document.querySelectorAll('#related-grid .related-card');
-    Array.prototype.forEach.call(relatedCards, function (card) {
+    // The same four tests for every result, so a click never says which result it came from.
+    document.querySelectorAll('[data-next]').forEach(function (card) {
       card.addEventListener('click', function () {
-        var key = card.getAttribute('data-related-key') || card.getAttribute('href');
-        trackEvent('attachment_reflection_related_click', Object.assign(eventContext('direct'), { target_slug: key, is_hero: false }));
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', 'content_cta_click', {
-            event_category: 'engagement',
-            page_path: location.pathname,
-            target_url: card.href,
-            link_id: 'attachment_style_related_' + (card.getAttribute('data-related-key') || 'link')
-          });
-        }
+        var slug = card.getAttribute('data-next');
+        trackEvent('attachment_reflection_related_click', Object.assign(eventContext('direct'), { target_slug: slug, is_hero: card.classList.contains('next-main') }));
       });
     });
     aboutDetails.addEventListener('toggle', function () {
@@ -644,7 +673,7 @@
     langSelect.addEventListener('change', async function () {
       await i18n.setLanguage(this.value);
       applyReflectionCopy();
-      if (chatScreen.classList.contains('active')) renderScenario(currentScenario, true);
+      if (chatScreen.classList.contains('active')) openScenario(currentScenario, false);
     });
 
     function updateClock() {

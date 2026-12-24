@@ -14,8 +14,7 @@
     "disclaimer": "Hanya untuk hiburan. Bukan diagnosis klinis.",
     "start": "Mulai Chatting 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Pasangan",
     "typing": "mengetik...",
@@ -233,5 +232,73 @@
     "badge": "BACAAN RELASI & KELEKATAN",
     "readPill": "Lihat Buku ↗",
     "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+  },
+  "v2": {
+    "back": "Pesan sebelumnya",
+    "counts": "Pembagian 10 balasanmu",
+    "mine": "Paling sering",
+    "show": "Seperti apa balasan ini",
+    "need": "Yang mungkin ada di baliknya",
+    "say": "Satu kalimat yang bisa kamu kirim",
+    "copy": "Salin kalimat ini",
+    "pair": "Bandingkan dengan orang terdekat",
+    "pairLead": "Pilih balasan yang paling mirip dengannya. Pilihanmu hanya ada di halaman ini.",
+    "theyNeed": "Yang mungkin membantunya",
+    "replies": "Baca lagi 10 balasanmu",
+    "replyLead": "Saat kamu memilih balasan lain, balasan yang stabil dan langsung ditampilkan di bawahnya.",
+    "steady": "Balasan yang stabil",
+    "send": "Kirim tes ini ke seseorang",
+    "save": "Simpan sebagai gambar",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba berikutnya",
+    "looks": [
+      "Kamu menjawab yang ditanyakan, menyebut perasaanmu, dan memberi ruang bagi dia.",
+      "Kamu cepat membalas, cepat minta maaf, dan bertanya apakah semuanya masih baik.",
+      "Kamu membalas singkat, cepat beralih, dan kembali ke urusanmu.",
+      "Kamu ingin membalas dengan hangat, lalu ragu, melunakkannya, atau menghapusnya."
+    ],
+    "needs": [
+      "Keinginan untuk dekat tanpa kehilangan ritmemu. Karena kamu tampak baik-baik saja, kebutuhanmu bisa terlewat.",
+      "Keinginan tahu posisi hubungan kalian. Diam mudah diisi dengan dugaan terburuk.",
+      "Kebutuhan ruang untuk berpikir. Diminta bicara soal perasaan saat itu juga bisa terasa menekan.",
+      "Keinginan untuk dekat dan aman sekaligus. Setiap langkah maju membawa keraguan."
+    ],
+    "says": [
+      "Terima kasih sudah cerita. Minggu ini aku juga butuh waktu sendiri. Kita atur keduanya, yuk?",
+      "Aku mulai merasa cemas. Boleh kabari kapan kamu bisa bicara?",
+      "Ini penting bagiku dan aku butuh satu jam untuk berpikir. Aku telepon jam delapan.",
+      "Aku ingin menjawab, tapi agak gugup. Boleh pelan-pelan?"
+    ],
+    "pairs": {
+      "ss": "Kalian sama-sama bicara langsung. Terus ajukan pertanyaan kecil agar ketenangan tidak berubah menjadi tebakan.",
+      "sa": "Waktu yang jelas dan pesan singkat lebih menenangkan daripada penjelasan panjang. Sepakati arti balasan yang terlambat.",
+      "sv": "Sebutkan topiknya dan beri waktu berpikir. Sepakati kapan membahasnya lagi.",
+      "sf": "Buat janji yang kecil dan pasti. Menepatinya berulang kali membangun kepercayaan lebih dari satu obrolan besar.",
+      "aa": "Kalian mencari tanda pada saat yang sama. Tentukan siapa membalas dulu, dan bilang jika hanya lelah.",
+      "av": "Makin banyak yang satu bertanya, makin jauh yang lain mundur. Sepakati jeda dengan waktu selesai: ruang bagi satu, kepastian bagi yang lain.",
+      "af": "Kalian sama-sama membaca yang tersirat. Sampaikan versi sederhananya dulu, lalu bicarakan perasaannya.",
+      "vv": "Suasana tenang, tetapi hal penting bisa tak terucap. Tetapkan satu malam khusus untuk itu.",
+      "vf": "Kalian bisa diam karena alasan berbeda. Pesan singkat “aku masih di sini, beri aku waktu sampai besok” membantu.",
+      "ff": "Kalian mungkin bergantian mendekat dan menjauh. Pilih satu hal kecil yang kalian tepati tiap minggu."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "Tes Sensitivitas HSP",
+      "line": "Apakah kamu sangat sensitif?"
+    },
+    "stress_check": {
+      "name": "Pemeriksa Tingkat Stres",
+      "line": "Ukur tingkat stres Anda"
+    },
+    "animal_personality": {
+      "name": "Tes Kepribadian Hewan",
+      "line": "Temukan hewan batin Anda"
+    },
+    "future_self": {
+      "name": "10 Tahun Kemudian",
+      "line": "Temukan diri masa depan Anda"
+    }
   }
 }

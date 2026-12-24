@@ -14,8 +14,7 @@
     "disclaimer": "Solo para entretenimiento. No es un diagnóstico clínico.",
     "start": "Empezar a Chatear 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Pareja",
     "typing": "escribiendo...",
@@ -233,5 +232,73 @@
     "badge": "LECTURAS SOBRE RELACIONES Y APEGO",
     "readPill": "Ver Libro ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
+  },
+  "v2": {
+    "back": "Mensaje anterior",
+    "counts": "Cómo se reparten tus 10 respuestas",
+    "mine": "La más frecuente",
+    "show": "Cómo suelen ser estas respuestas",
+    "need": "Lo que puede haber debajo",
+    "say": "Una frase que puedes enviar",
+    "copy": "Copiar esta frase",
+    "pair": "Compara con alguien cercano",
+    "pairLead": "Elige las respuestas que más se parecen a las suyas. Tu elección se queda en esta página.",
+    "theyNeed": "Lo que puede ayudarle",
+    "replies": "Vuelve a leer tus 10 respuestas",
+    "replyLead": "Donde elegiste otro tipo de respuesta, verás debajo una estable y directa.",
+    "steady": "Una respuesta estable",
+    "send": "Enviar este test a alguien",
+    "save": "Guardar como imagen",
+    "hold": "Mantén pulsada la imagen para guardarla.",
+    "close": "Cerrar",
+    "next": "Qué probar ahora",
+    "looks": [
+      "Respondes a lo que te preguntan, dices lo que sientes y dejas espacio a la otra persona.",
+      "Respondes rápido, te disculpas pronto y preguntas si todo sigue bien.",
+      "Respondes breve, pasas página pronto y vuelves a lo tuyo.",
+      "Quieres responder con cariño, pero dudas, lo suavizas o lo borras."
+    ],
+    "needs": [
+      "Ganas de estar cerca sin perder tu ritmo. Como pareces estar bien, tus necesidades pueden pasar desapercibidas.",
+      "Ganas de saber en qué punto estáis. El silencio se llena con la peor explicación.",
+      "Necesidad de espacio para pensar. Que te pidan sentimientos al momento puede sentirse como presión.",
+      "Ganas de cercanía y de seguridad a la vez. Cada paso adelante trae una duda."
+    ],
+    "says": [
+      "Gracias por contármelo. Esta semana también necesito un rato para mí. ¿Organizamos las dos cosas?",
+      "Noto que me estoy preocupando. ¿Me dices cuándo podrás hablar?",
+      "Esto me importa y necesito una hora para pensar. Te llamo a las ocho.",
+      "Quiero responderte y me da un poco de miedo. ¿Podemos ir despacio?"
+    ],
+    "pairs": {
+      "ss": "Ambos decís las cosas de forma directa. Seguid haciendo preguntas pequeñas para que la calma no se vuelva suposición.",
+      "sa": "Una hora clara y un mensaje corto calman más que una explicación larga. Acordad qué significa una respuesta tardía.",
+      "sv": "Di cuál es el tema y da tiempo para pensar. Acordad cuándo lo retomaréis.",
+      "sf": "Haz promesas pequeñas y concretas. Repetirlas da más confianza que una gran charla.",
+      "aa": "Los dos buscáis una señal a la vez. Decidid quién responde primero y avisad cuando solo sea cansancio.",
+      "av": "Cuanto más pregunta uno, más se aleja el otro. Acordad una pausa con hora de fin: espacio para uno, certeza para el otro.",
+      "af": "Los dos leéis entre líneas. Decid primero la versión sencilla y luego hablad de lo que sentís.",
+      "vv": "Hay paz, pero lo importante puede quedar sin decir. Reservad una noche fija para ello.",
+      "vf": "Los dos podéis callar por motivos distintos. Ayuda un breve «sigo aquí, dame hasta mañana».",
+      "ff": "Puede que os acerquéis y os alejéis por turnos. Elegid una cosa pequeña que cumpláis cada semana."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "Test de Sensibilidad HSP",
+      "line": "¿Eres altamente sensible?"
+    },
+    "stress_check": {
+      "name": "Comprobador de Nivel de Estrés",
+      "line": "Mide tu nivel de estrés"
+    },
+    "animal_personality": {
+      "name": "Test de Personalidad Animal",
+      "line": "Encuentra tu animal interior"
+    },
+    "future_self": {
+      "name": "10 Años en el Futuro",
+      "line": "Descubre tu yo futuro"
+    }
   }
 }

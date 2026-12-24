@@ -14,8 +14,7 @@
     "disclaimer": "À des fins de divertissement uniquement. Pas un diagnostic clinique.",
     "start": "Commencer à chatter 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Partenaire",
     "typing": "écrit...",
@@ -233,5 +232,73 @@
     "badge": "LECTURES COUPLE & ATTACHEMENT",
     "readPill": "Voir le Livre ↗",
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
+  },
+  "v2": {
+    "back": "Message précédent",
+    "counts": "La répartition de vos 10 réponses",
+    "mine": "La plus fréquente",
+    "show": "À quoi ressemblent ces réponses",
+    "need": "Ce qu’il peut y avoir dessous",
+    "say": "Une phrase à envoyer",
+    "copy": "Copier cette phrase",
+    "pair": "Comparez avec un proche",
+    "pairLead": "Choisissez les réponses qui lui ressemblent le plus. Votre choix reste sur cette page.",
+    "theyNeed": "Ce qui peut l’aider",
+    "replies": "Relisez vos 10 réponses",
+    "replyLead": "Là où vous avez répondu autrement, une réponse stable et directe s’affiche dessous.",
+    "steady": "Une réponse stable",
+    "send": "Envoyer ce test à quelqu’un",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "À essayer ensuite",
+    "looks": [
+      "Vous répondez à la question, dites ce que vous ressentez et laissez de la place à l’autre.",
+      "Vous répondez vite, vous excusez tôt et demandez si tout va toujours bien.",
+      "Vous répondez court, passez vite à autre chose et revenez à vos occupations.",
+      "Vous voulez répondre avec chaleur, puis vous hésitez, atténuez ou effacez."
+    ],
+    "needs": [
+      "L’envie d’être proche sans perdre votre rythme. Comme vous semblez aller bien, vos besoins peuvent passer inaperçus.",
+      "L’envie de savoir où vous en êtes. Le silence se remplit de la pire explication.",
+      "Le besoin d’espace pour réfléchir. Parler de ses émotions sur-le-champ peut peser.",
+      "L’envie de proximité et de sécurité à la fois. Chaque pas en avant amène un doute."
+    ],
+    "says": [
+      "Merci de me l’avoir dit. J’ai aussi besoin d’un peu de temps cette semaine. On prévoit les deux ?",
+      "Je sens que je m’inquiète. Tu peux me dire quand tu seras disponible pour parler ?",
+      "C’est important pour moi et j’ai besoin d’une heure pour réfléchir. Je t’appelle à 20 h.",
+      "J’ai envie de te répondre et ça m’intimide un peu. On peut y aller doucement ?"
+    ],
+    "pairs": {
+      "ss": "Vous parlez tous deux directement. Continuez à poser de petites questions pour que le calme ne devienne pas une supposition.",
+      "sa": "Une heure claire et un court message rassurent plus qu’une longue explication. Convenez de ce que signifie une réponse tardive.",
+      "sv": "Annoncez le sujet et laissez du temps pour réfléchir. Convenez du moment où vous y reviendrez.",
+      "sf": "Faites des promesses petites et précises. La régularité crée plus de confiance qu’une grande discussion.",
+      "aa": "Vous cherchez un signe au même moment. Décidez qui répond d’abord, et dites-le quand c’est juste de la fatigue.",
+      "av": "Plus l’un demande, plus l’autre recule. Convenez d’une pause avec une heure de fin : de l’espace pour l’un, une certitude pour l’autre.",
+      "af": "Vous lisez tous deux entre les lignes. Dites d’abord la version simple, puis parlez du ressenti.",
+      "vv": "Tout reste paisible, mais l’important peut rester non dit. Réservez-lui une soirée fixe.",
+      "vf": "Vous pouvez vous taire pour des raisons différentes. Un court « je suis là, laisse-moi jusqu’à demain » aide.",
+      "ff": "Vous pouvez vous rapprocher et reculer à tour de rôle. Choisissez une petite chose à tenir chaque semaine."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "Test de Sensibilité HSP",
+      "line": "Êtes-vous hypersensible ?"
+    },
+    "stress_check": {
+      "name": "Vérificateur de Niveau de Stress",
+      "line": "Mesurez votre niveau de stress"
+    },
+    "animal_personality": {
+      "name": "Test de Personnalité Animale",
+      "line": "Trouvez votre animal intérieur"
+    },
+    "future_self": {
+      "name": "10 Ans Plus Tard",
+      "line": "Découvrez votre futur moi"
+    }
   }
 }

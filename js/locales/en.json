@@ -14,8 +14,7 @@
     "disclaimer": "For entertainment only. Not a clinical diagnosis.",
     "start": "Start Chatting 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Partner",
     "typing": "typing...",
@@ -233,5 +232,73 @@
     "badge": "RELATIONSHIP & ATTACHMENT READING",
     "readPill": "View Book ↗",
     "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain earns from qualifying purchases, at no extra cost to you."
+  },
+  "v2": {
+    "back": "Previous message",
+    "counts": "How your 10 replies split",
+    "mine": "Most frequent",
+    "show": "How these replies tend to look",
+    "need": "What may sit underneath",
+    "say": "A sentence you can send",
+    "copy": "Copy this sentence",
+    "pair": "Compare with someone close to you",
+    "pairLead": "Pick the replies that sound most like them. Your choice stays on this page.",
+    "theyNeed": "What may help them",
+    "replies": "Read your 10 replies again",
+    "replyLead": "Where you chose another kind of reply, a steady one is shown below it.",
+    "steady": "A steady reply",
+    "send": "Send this test to someone",
+    "save": "Save as a picture",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close",
+    "next": "What to try next",
+    "looks": [
+      "You answer what was asked, say what you feel and leave room for the other person.",
+      "You reply fast, apologize early and ask whether everything is still all right.",
+      "You keep it short, move on quickly and return to your own things.",
+      "You want to answer warmly, then hesitate, soften it or delete it."
+    ],
+    "needs": [
+      "A wish to stay close without losing your own pace. Your own needs can go unnoticed because you seem fine.",
+      "A wish to know where you stand. Silence gets filled with the worst explanation.",
+      "A wish for room to think. Being asked for feelings on the spot can feel like pressure.",
+      "A wish for closeness and for safety at the same time. Each step forward brings a doubt."
+    ],
+    "says": [
+      "I'm glad you told me. I need a little time this week too. Can we plan both?",
+      "I notice I'm getting worried. Can you tell me when you'll have time to talk?",
+      "I care about this and need an hour to think. I'll call you at eight.",
+      "I want to answer and I'm nervous about it. Can we go slowly?"
+    ],
+    "pairs": {
+      "ss": "You both say things directly. Keep asking small questions, so that calm does not turn into guessing.",
+      "sa": "A clear time and a short message settle more than a long explanation. Agree on what a late reply means.",
+      "sv": "Name the topic and give time to think. Agree on when you will come back to it.",
+      "sf": "Keep your promises small and exact. Steady repetition builds more trust than one big talk.",
+      "aa": "You both look for a sign at the same moment. Decide who answers first, and say when you are only tired.",
+      "av": "One asks more, the other steps back further. Agree on a pause with an end time: space for one, certainty for the other.",
+      "af": "Both of you read between the lines. Say the simple version first, then talk about the feeling.",
+      "vv": "Things stay peaceful, and important topics can stay unspoken. Set one fixed evening for them.",
+      "vf": "Both may go quiet for different reasons. A short “I'm still here, I need until tomorrow” helps.",
+      "ff": "You may take turns coming close and pulling back. Choose one small thing you both keep every week."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "HSP Sensitivity Test",
+      "line": "Are you highly sensitive?"
+    },
+    "stress_check": {
+      "name": "Stress Level Check",
+      "line": "Measure your stress level"
+    },
+    "animal_personality": {
+      "name": "Animal Personality Test",
+      "line": "Find your inner animal"
+    },
+    "future_self": {
+      "name": "10 Years From Now",
+      "line": "Discover your future archetype"
+    }
   }
 }

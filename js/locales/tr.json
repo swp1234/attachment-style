@@ -14,8 +14,7 @@
     "disclaimer": "Sadece eğlence amaçlıdır. Klinik bir teşhis değildir.",
     "start": "Mesajlaşmaya Başla 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Partner",
     "typing": "yazıyor...",
@@ -233,5 +232,73 @@
     "badge": "İLİŞKİ & BAĞLANMA OKUMALARI",
     "readPill": "Kitabı Gör ↗",
     "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+  },
+  "v2": {
+    "back": "Önceki mesaj",
+    "counts": "10 yanıtının dağılımı",
+    "mine": "En sık",
+    "show": "Bu yanıtlar nasıl görünür",
+    "need": "Altında ne olabilir",
+    "say": "Gönderebileceğin bir cümle",
+    "copy": "Bu cümleyi kopyala",
+    "pair": "Yakın biriyle karşılaştır",
+    "pairLead": "Onun yanıtlarına en çok benzeyeni seç. Seçimin yalnızca bu sayfada kalır.",
+    "theyNeed": "Ona ne iyi gelebilir",
+    "replies": "10 yanıtını yeniden oku",
+    "replyLead": "Başka tür bir yanıt seçtiğin yerlerde, altında dengeli ve doğrudan bir yanıt gösterilir.",
+    "steady": "Dengeli bir yanıt",
+    "send": "Bu testi birine gönder",
+    "save": "Resim olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tut.",
+    "close": "Kapat",
+    "next": "Sırada ne var",
+    "looks": [
+      "Sorulana yanıt verir, ne hissettiğini söyler ve karşındakine yer bırakırsın.",
+      "Hızlı yanıt verir, hemen özür diler ve her şeyin yolunda olup olmadığını sorarsın.",
+      "Kısa yazar, çabuk geçer ve kendi işine dönersin.",
+      "Sıcak bir yanıt vermek istersin, sonra duraksar, yumuşatır ya da silersin."
+    ],
+    "needs": [
+      "Kendi hızını kaybetmeden yakın kalma isteği. İyi göründüğün için ihtiyaçların fark edilmeyebilir.",
+      "İlişkinizin nerede olduğunu bilme isteği. Sessizlik en kötü açıklamayla dolar.",
+      "Düşünmek için alan ihtiyacı. Duyguların hemen sorulması baskı gibi gelebilir.",
+      "Aynı anda hem yakınlık hem güven isteği. Her adım bir şüphe getirir."
+    ],
+    "says": [
+      "Anlattığın için teşekkürler. Bu hafta benim de biraz zamana ihtiyacım var. İkisini de planlayalım mı?",
+      "Kaygılanmaya başladığımı fark ettim. Ne zaman konuşabileceğini söyler misin?",
+      "Bu benim için önemli, düşünmek için bir saate ihtiyacım var. Sekizde ararım.",
+      "Yanıt vermek istiyorum ama biraz geriliyorum. Yavaş gidebilir miyiz?"
+    ],
+    "pairs": {
+      "ss": "İkiniz de açık konuşuyorsunuz. Sakinlik tahmine dönüşmesin diye küçük sorular sormayı sürdürün.",
+      "sa": "Net bir saat ve kısa bir mesaj, uzun açıklamadan daha çok rahatlatır. Geç yanıtın ne anlama geldiğini kararlaştırın.",
+      "sv": "Konuyu söyle ve düşünmesi için zaman ver. Ne zaman döneceğinizi kararlaştırın.",
+      "sf": "Sözlerin küçük ve kesin olsun. Düzenli tekrar, tek bir büyük konuşmadan daha çok güven verir.",
+      "aa": "İkiniz de aynı anda bir işaret arıyorsunuz. Önce kimin yanıt vereceğini belirleyin, yalnızca yorgunsanız söyleyin.",
+      "av": "Biri sordukça diğeri uzaklaşır. Bitiş saati olan bir ara belirleyin: birine alan, diğerine kesinlik.",
+      "af": "İkiniz de satır aralarını okuyorsunuz. Önce sade hâlini söyleyin, sonra duyguyu konuşun.",
+      "vv": "Ortam huzurlu, ama önemli konular konuşulmadan kalabilir. Bunlar için sabit bir akşam ayırın.",
+      "vf": "İkiniz de farklı nedenlerle susabilirsiniz. Kısa bir “buradayım, yarına kadar zaman ver” işe yarar.",
+      "ff": "Sırayla yaklaşıp uzaklaşabilirsiniz. Her hafta birlikte tutacağınız küçük bir şey seçin."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "HSP Hassasiyet Testi",
+      "line": "Yüksek hassasiyetli misin?"
+    },
+    "stress_check": {
+      "name": "Stres Seviyesi Kontrolü",
+      "line": "Stres seviyenizi ölçün"
+    },
+    "animal_personality": {
+      "name": "Hayvan Kişilik Testi",
+      "line": "İç hayvanınızı bulun"
+    },
+    "future_self": {
+      "name": "10 Yıl Sonra",
+      "line": "Gelecek öz-arketipi keşfedin"
+    }
   }
 }

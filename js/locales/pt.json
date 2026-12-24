@@ -14,8 +14,7 @@
     "disclaimer": "Apenas para entretenimento. Não é um diagnóstico clínico.",
     "start": "Começar a Conversar 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Parceiro(a)",
     "typing": "digitando...",
@@ -233,5 +232,73 @@
     "badge": "LEITURAS SOBRE RELACIONAMENTO",
     "readPill": "Ver Livro ↗",
     "disclosure": "Aviso de afiliação: como associado da Amazon, o DopaBrain ganha comissão por compras qualificadas, sem custo extra para você."
+  },
+  "v2": {
+    "back": "Mensagem anterior",
+    "counts": "Como suas 10 respostas se dividem",
+    "mine": "A mais frequente",
+    "show": "Como essas respostas costumam ser",
+    "need": "O que pode estar por trás",
+    "say": "Uma frase que você pode enviar",
+    "copy": "Copiar esta frase",
+    "pair": "Compare com alguém próximo",
+    "pairLead": "Escolha as respostas mais parecidas com as da pessoa. Sua escolha fica só nesta página.",
+    "theyNeed": "O que pode ajudar a pessoa",
+    "replies": "Releia suas 10 respostas",
+    "replyLead": "Onde você escolheu outro tipo de resposta, mostramos abaixo uma estável e direta.",
+    "steady": "Uma resposta estável",
+    "send": "Enviar este teste para alguém",
+    "save": "Salvar como imagem",
+    "hold": "Toque e segure a imagem para salvar.",
+    "close": "Fechar",
+    "next": "O que experimentar agora",
+    "looks": [
+      "Você responde ao que foi perguntado, diz o que sente e deixa espaço para a outra pessoa.",
+      "Você responde rápido, pede desculpas logo e pergunta se está tudo bem.",
+      "Você responde de forma curta, segue em frente e volta às suas coisas.",
+      "Você quer responder com carinho, mas hesita, suaviza ou apaga."
+    ],
+    "needs": [
+      "Vontade de ficar perto sem perder seu ritmo. Como você parece bem, suas necessidades podem passar despercebidas.",
+      "Vontade de saber como vocês estão. O silêncio é preenchido com a pior explicação.",
+      "Necessidade de espaço para pensar. Pedir sentimentos na hora pode parecer pressão.",
+      "Vontade de proximidade e de segurança ao mesmo tempo. Cada passo à frente traz uma dúvida."
+    ],
+    "says": [
+      "Que bom que você me contou. Também preciso de um tempo para mim esta semana. Vamos planejar os dois?",
+      "Percebi que estou ficando com medo. Você me diz quando pode conversar?",
+      "Isso é importante para mim e preciso de uma hora para pensar. Ligo às oito.",
+      "Quero responder e isso me deixa um pouco sem jeito. Podemos ir devagar?"
+    ],
+    "pairs": {
+      "ss": "Vocês dois falam de forma direta. Continuem fazendo perguntas pequenas para a calma não virar suposição.",
+      "sa": "Um horário claro e uma mensagem curta acalmam mais que uma explicação longa. Combinem o que significa uma resposta atrasada.",
+      "sv": "Diga qual é o assunto e dê tempo para pensar. Combinem quando voltarão a ele.",
+      "sf": "Faça promessas pequenas e exatas. Cumprir sempre constrói mais confiança que uma grande conversa.",
+      "aa": "Vocês dois procuram um sinal ao mesmo tempo. Decidam quem responde primeiro e avisem quando for só cansaço.",
+      "av": "Quanto mais um pergunta, mais o outro se afasta. Combinem uma pausa com hora para acabar: espaço para um, certeza para o outro.",
+      "af": "Vocês dois leem nas entrelinhas. Digam primeiro a versão simples e depois falem do sentimento.",
+      "vv": "Há paz, mas assuntos importantes podem ficar sem ser ditos. Reservem uma noite fixa para eles.",
+      "vf": "Os dois podem se calar por motivos diferentes. Um breve “estou aqui, preciso até amanhã” ajuda.",
+      "ff": "Vocês podem se aproximar e se afastar em turnos. Escolham uma coisa pequena para cumprir toda semana."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "Teste de Sensibilidade HSP",
+      "line": "Você é altamente sensível?"
+    },
+    "stress_check": {
+      "name": "Verificador de Nível de Estresse",
+      "line": "Meça seu nível de estresse"
+    },
+    "animal_personality": {
+      "name": "Teste de Personalidade Animal",
+      "line": "Encontre seu animal interior"
+    },
+    "future_self": {
+      "name": "10 Anos no Futuro",
+      "line": "Descubra seu futuro pessoal"
+    }
   }
 }

@@ -14,8 +14,7 @@
     "disclaimer": "Nur zur Unterhaltung. Keine klinische Diagnose.",
     "start": "Chat starten 💬"
   },
-  "button": {
-  },
+  "button": {},
   "chat": {
     "partner": "Partner",
     "typing": "tippt...",
@@ -233,5 +232,73 @@
     "badge": "BEZIEHUNGS- & BINDUNGSPSYCHOLOGIE",
     "readPill": "Buch ansehen ↗",
     "disclosure": "Hinweis zu Affiliate-Links: Als Amazon-Partner verdient DopaBrain an qualifizierten Käufen, ohne Mehrkosten für dich."
+  },
+  "v2": {
+    "back": "Vorherige Nachricht",
+    "counts": "So verteilen sich deine 10 Antworten",
+    "mine": "Am häufigsten",
+    "show": "So sehen diese Antworten oft aus",
+    "need": "Was darunter liegen kann",
+    "say": "Ein Satz, den du schicken kannst",
+    "copy": "Diesen Satz kopieren",
+    "pair": "Vergleich mit einem nahen Menschen",
+    "pairLead": "Wähle die Antworten, die am ehesten nach dieser Person klingen. Deine Wahl bleibt auf dieser Seite.",
+    "theyNeed": "Was der anderen Person helfen kann",
+    "replies": "Deine 10 Antworten noch einmal lesen",
+    "replyLead": "Wo du anders geantwortet hast, steht darunter eine stabile und direkte Antwort.",
+    "steady": "Eine stabile Antwort",
+    "send": "Diesen Test jemandem schicken",
+    "save": "Als Bild speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen",
+    "next": "Was du als Nächstes probieren kannst",
+    "looks": [
+      "Du antwortest auf die Frage, sagst, was du fühlst, und lässt der anderen Person Raum.",
+      "Du antwortest schnell, entschuldigst dich früh und fragst, ob noch alles gut ist.",
+      "Du antwortest kurz, gehst schnell weiter und kehrst zu deinen Dingen zurück.",
+      "Du möchtest herzlich antworten, zögerst dann, schwächst es ab oder löschst es."
+    ],
+    "needs": [
+      "Der Wunsch nach Nähe im eigenen Tempo. Weil es dir gut zu gehen scheint, werden deine Bedürfnisse leicht übersehen.",
+      "Der Wunsch zu wissen, woran du bist. Schweigen füllt sich mit der schlimmsten Erklärung.",
+      "Der Wunsch nach Raum zum Nachdenken. Sofort über Gefühle zu reden kann sich wie Druck anfühlen.",
+      "Der Wunsch nach Nähe und Sicherheit zugleich. Jeder Schritt nach vorn bringt einen Zweifel mit."
+    ],
+    "says": [
+      "Schön, dass du es mir sagst. Ich brauche diese Woche auch etwas Zeit für mich. Planen wir beides?",
+      "Ich merke, dass ich unruhig werde. Sagst du mir, wann du Zeit zum Reden hast?",
+      "Das ist mir wichtig, und ich brauche eine Stunde zum Nachdenken. Ich rufe um acht an.",
+      "Ich möchte antworten und bin nervös dabei. Können wir es langsam angehen?"
+    ],
+    "pairs": {
+      "ss": "Ihr sprecht beide direkt. Stellt weiter kleine Fragen, damit aus Ruhe kein Raten wird.",
+      "sa": "Eine klare Uhrzeit und eine kurze Nachricht beruhigen mehr als eine lange Erklärung. Klärt, was eine späte Antwort bedeutet.",
+      "sv": "Nenne das Thema und gib Zeit zum Nachdenken. Vereinbart, wann ihr darauf zurückkommt.",
+      "sf": "Halte Zusagen klein und genau. Verlässliche Wiederholung schafft mehr Vertrauen als ein großes Gespräch.",
+      "aa": "Ihr sucht beide im selben Moment ein Zeichen. Legt fest, wer zuerst antwortet, und sagt es, wenn ihr nur müde seid.",
+      "av": "Je mehr eine Person fragt, desto weiter weicht die andere zurück. Vereinbart eine Pause mit Endzeit: Raum für die eine, Gewissheit für die andere.",
+      "af": "Ihr lest beide zwischen den Zeilen. Sagt zuerst die einfache Fassung, dann sprecht über das Gefühl.",
+      "vv": "Es bleibt friedlich, aber Wichtiges bleibt leicht ungesagt. Haltet dafür einen festen Abend frei.",
+      "vf": "Ihr werdet vielleicht aus verschiedenen Gründen still. Ein kurzes „Ich bin da, gib mir bis morgen“ hilft.",
+      "ff": "Vielleicht kommt ihr euch abwechselnd nah und zieht euch zurück. Wählt eine kleine Sache, die ihr jede Woche einhaltet."
+    }
+  },
+  "nextTests": {
+    "hsp_test": {
+      "name": "HSP-Sensibilitätstest",
+      "line": "Bist du hochsensibel?"
+    },
+    "stress_check": {
+      "name": "Stress-Check",
+      "line": "Miss dein Stresslevel"
+    },
+    "animal_personality": {
+      "name": "Tier-Persönlichkeitstest",
+      "line": "Finde dein inneres Tier"
+    },
+    "future_self": {
+      "name": "In 10 Jahren",
+      "line": "Entdecke dein zukünftiges Selbst"
+    }
   }
 }
