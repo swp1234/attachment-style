@@ -15,7 +15,6 @@
     "start": "Mesajlaşmaya Başla 💬"
   },
   "button": {
-    "save_result": "Sonucu kaydet"
   },
   "chat": {
     "partner": "Partner",
@@ -209,8 +208,6 @@
     "burnoutTest": "Tükenmişlik Testi",
     "stressResponse": "Stres Tepkisi",
     "anxietyType": "Kaygı Tipi",
-    "shadowWork": "G?lge ?al??ma testi",
-    "traumaResponse": "Travma tepkisi",
     "title": "Daha fazla testi keşfet",
     "stressCheck": "Stres Testi",
     "hspTest": "HSP Hassasiyet Testi",

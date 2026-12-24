@@ -15,7 +15,6 @@
     "start": "चैट शुरू करें 💬"
   },
   "button": {
-    "save_result": "?????? ??????"
   },
   "chat": {
     "partner": "पार्टनर",
@@ -209,8 +208,6 @@
     "burnoutTest": "बर्नआउट टेस्ट",
     "stressResponse": "तनाव प्रतिक्रिया",
     "anxietyType": "चिंता प्रकार",
-    "shadowWork": "???? ???? ??????",
-    "traumaResponse": "?????? ???????????",
     "title": "अन्य आत्मचिंतन परीक्षण देखें",
     "stressCheck": "तनाव परीक्षण",
     "hspTest": "HSP संवेदनशीलता परीक्षण",

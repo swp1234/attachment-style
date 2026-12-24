@@ -15,7 +15,6 @@
     "start": "Mulai Chatting 💬"
   },
   "button": {
-    "save_result": "Simpan hasil"
   },
   "chat": {
     "partner": "Pasangan",
@@ -209,8 +208,6 @@
     "burnoutTest": "Tes Burnout",
     "stressResponse": "Respons Stres",
     "anxietyType": "Tipe Kecemasan",
-    "shadowWork": "Kuis shadow work",
-    "traumaResponse": "Respons trauma",
     "title": "Jelajahi tes lainnya",
     "stressCheck": "Tes Stres",
     "hspTest": "Tes HSP",

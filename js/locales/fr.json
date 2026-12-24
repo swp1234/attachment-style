@@ -15,7 +15,6 @@
     "start": "Commencer à chatter 💬"
   },
   "button": {
-    "save_result": "Enregistrer le r?sultat"
   },
   "chat": {
     "partner": "Partenaire",
@@ -209,8 +208,6 @@
     "burnoutTest": "Test de Burnout",
     "stressResponse": "Réponse au Stress",
     "anxietyType": "Type d'Anxiété",
-    "shadowWork": "Quiz shadow work",
-    "traumaResponse": "R?ponse au traumatisme",
     "title": "Découvrir d’autres tests",
     "stressCheck": "Test de Stress",
     "hspTest": "Test HSP",

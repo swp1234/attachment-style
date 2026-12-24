@@ -15,7 +15,6 @@
     "start": "Empezar a Chatear 💬"
   },
   "button": {
-    "save_result": "Guardar resultado"
   },
   "chat": {
     "partner": "Pareja",
@@ -209,8 +208,6 @@
     "burnoutTest": "Test de Burnout",
     "stressResponse": "Respuesta al Estrés",
     "anxietyType": "Tipo de Ansiedad",
-    "shadowWork": "Test de sombra",
-    "traumaResponse": "Respuesta al trauma",
     "title": "Explora más reflexiones",
     "stressCheck": "Test de Estrés",
     "hspTest": "Test PAS (HSP)",

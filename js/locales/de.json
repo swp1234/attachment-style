@@ -15,7 +15,6 @@
     "start": "Chat starten 💬"
   },
   "button": {
-    "save_result": "Ergebnis speichern"
   },
   "chat": {
     "partner": "Partner",
@@ -209,8 +208,6 @@
     "burnoutTest": "Burnout-Test",
     "stressResponse": "Stressreaktion",
     "anxietyType": "Angsttyp",
-    "shadowWork": "Shadow-Work-Quiz",
-    "traumaResponse": "Trauma-Reaktion",
     "title": "Weitere Reflexionen entdecken",
     "stressCheck": "Stresstest",
     "hspTest": "HSP-Test",

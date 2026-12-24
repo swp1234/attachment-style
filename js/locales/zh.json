@@ -15,7 +15,6 @@
     "start": "开始聊天 💬"
   },
   "button": {
-    "save_result": "????"
   },
   "chat": {
     "partner": "另一半",
@@ -209,8 +208,6 @@
     "burnoutTest": "职业倦怠测试",
     "stressResponse": "压力反应",
     "anxietyType": "焦虑类型",
-    "shadowWork": "??????",
-    "traumaResponse": "????",
     "title": "探索更多心理测试",
     "stressCheck": "压力自测",
     "hspTest": "高敏感测试",
