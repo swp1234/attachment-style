@@ -279,7 +279,28 @@
       "vv": "Suasana tenang, tetapi hal penting bisa tak terucap. Tetapkan satu malam khusus untuk itu.",
       "vf": "Kalian bisa diam karena alasan berbeda. Pesan singkat “aku masih di sini, beri aku waktu sampai besok” membantu.",
       "ff": "Kalian mungkin bergantian mendekat dan menjauh. Pilih satu hal kecil yang kalian tepati tiap minggu."
-    }
+    },
+    "when": {
+      "title": "Momen apa memunculkan balasan apa",
+      "warm": "Saat pesannya hangat",
+      "tense": "Saat ada yang tidak beres",
+      "spread": "Tidak ada satu jenis yang menonjol. Kamu membalas berbeda di tiap situasi.",
+      "scene": "Kalau kamu membalas adegan ini lagi",
+      "sceneLead": "Balasanmu, di samping balasan yang lebih langsung.",
+      "warmLooks": [
+        "Kamu menerima kehangatan itu apa adanya dan membalasnya juga.",
+        "Setelah pesan yang hangat pun, kamu masih memastikan sekali lagi apakah itu benar dan semuanya baik.",
+        "Kamu membalas singkat lalu lanjut. Dia mungkin tidak tahu seberapa senang kamu.",
+        "Kamu senang, tetapi ragu datang lebih dulu. Mungkin tidak semua yang ingin kamu katakan sampai."
+      ],
+      "tenseLooks": [
+        "Kamu tidak menghindar. Kamu membalas dan memberi ruang baginya untuk bicara.",
+        "Kamu lebih dulu minta maaf atau memastikan apakah dia marah. Apa yang sebenarnya terjadi bisa jadi tertunda.",
+        "Kamu cepat menutup topik atau kembali ke urusanmu. Baginya itu bisa terlihat seperti pintu tertutup.",
+        "Ada rasa takut kehilangan hubungan di balasanmu. Kalau kamu mengatakannya, dia bisa tahu."
+      ]
+    },
+    "start": "Mulai mengobrol"
   },
   "nextTests": {
     "hsp_test": {

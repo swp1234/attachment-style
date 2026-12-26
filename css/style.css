@@ -871,3 +871,6 @@ body {
 @media (max-width: 480px) {
   #start-screen .dx-stage img { height: 150px; width: auto; }
 }
+.when-part + .when-part { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--t-line); }
+.letter-card .when-part h3 { margin-top: 0; }
+.letter-card .when-counts { margin-bottom: 4px; color: var(--t-accent-ink); font-size: 14px; font-weight: 700; }

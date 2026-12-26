@@ -279,7 +279,28 @@
       "vv": "Es bleibt friedlich, aber Wichtiges bleibt leicht ungesagt. Haltet dafür einen festen Abend frei.",
       "vf": "Ihr werdet vielleicht aus verschiedenen Gründen still. Ein kurzes „Ich bin da, gib mir bis morgen“ hilft.",
       "ff": "Vielleicht kommt ihr euch abwechselnd nah und zieht euch zurück. Wählt eine kleine Sache, die ihr jede Woche einhaltet."
-    }
+    },
+    "when": {
+      "title": "Welche Momente welche Antwort brachten",
+      "warm": "Wenn die Nachricht liebevoll war",
+      "tense": "Wenn etwas nicht stimmte",
+      "spread": "Keine Art stach heraus. Du hast in jeder Situation anders geantwortet.",
+      "scene": "Wenn du auf diese Szene noch einmal antwortest",
+      "sceneLead": "Deine Antwort neben einer, die es direkter sagt.",
+      "warmLooks": [
+        "Du hast die Zuneigung angenommen und etwas davon zurückgegeben.",
+        "Auch nach einer liebevollen Nachricht hast du noch einmal nachgefragt, ob es stimmt und ob alles gut ist.",
+        "Du hast kurz geantwortet und bist weitergegangen. Vielleicht weiß die andere Person nicht, wie sehr du dich gefreut hast.",
+        "Du hast dich gefreut, aber das Zögern war schneller. Vielleicht kam nicht alles an, was du sagen wolltest."
+      ],
+      "tenseLooks": [
+        "Du bist nicht ausgewichen. Du hast geantwortet und Raum zum Reden gelassen.",
+        "Du hast dich zuerst entschuldigt oder geprüft, ob die andere Person sauer ist. Was wirklich los war, bleibt dabei leicht liegen.",
+        "Du hast das Thema schnell beendet oder dich wieder deinen Dingen zugewandt. Von außen kann das wie eine geschlossene Tür wirken.",
+        "In deinen Antworten steckte die Sorge, die Beziehung zu verlieren. Wenn du sie aussprichst, kann die andere Person davon wissen."
+      ]
+    },
+    "start": "Chat starten"
   },
   "nextTests": {
     "hsp_test": {

@@ -279,7 +279,28 @@
       "vv": "Things stay peaceful, and important topics can stay unspoken. Set one fixed evening for them.",
       "vf": "Both may go quiet for different reasons. A short “I'm still here, I need until tomorrow” helps.",
       "ff": "You may take turns coming close and pulling back. Choose one small thing you both keep every week."
-    }
+    },
+    "when": {
+      "title": "Which moments brought which reply",
+      "warm": "When the message was warm",
+      "tense": "When something was wrong",
+      "spread": "No single kind stood out. You answered each situation differently.",
+      "scene": "If you answered this scene again",
+      "sceneLead": "Your reply, next to one that says it more directly.",
+      "warmLooks": [
+        "You took the warmth as it came and gave some back.",
+        "Even after a kind message you checked once more: is it true, is it all right?",
+        "You answered briefly and moved on. The other person may not know how glad you were.",
+        "You were glad, and hesitation got there first. Part of what you wanted to say may not have arrived."
+      ],
+      "tenseLooks": [
+        "You did not avoid it. You answered and made room for the other person to talk.",
+        "You apologized first or checked whether they were angry. What actually happened can end up waiting.",
+        "You closed the topic quickly or went back to your own things. To the other person it can look like a closed door.",
+        "A worry about losing the relationship was mixed into your replies. If you say the worry out loud, the other person can know about it."
+      ]
+    },
+    "start": "Start chatting"
   },
   "nextTests": {
     "hsp_test": {

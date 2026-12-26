@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
   <title>Attachment Style Test - 10 Private Chat Scenes | DopaBrain</title>
   <meta name="description" content="Reflect on how you respond to closeness, reassurance, conflict, and space in 10 private relationship scenarios. Not a diagnosis or validated attachment assessment.">
-  <meta name="dateModified" content="2026-12-25">
+  <meta name="dateModified" content="2026-12-26">
   <link rel="canonical" href="https://dopabrain.com/attachment-style/">
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/attachment-style/">
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/attachment-style/">
@@ -26,7 +26,7 @@
   <meta name="twitter:description" content="10 private relationship scenarios for self-reflection.">
   <meta name="twitter:image" content="https://dopabrain.com/portal/img/share/attachment-style.png">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261225w">
+  <link rel="stylesheet" href="css/style.css?v=20261226a">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -36,7 +36,7 @@
           "name": "Attachment Response Reflection",
           "description": "A private 10-scenario reflection exploring attachment anxiety and avoidance patterns in relationship communication. It is an educational self-reflection, not the ECR-R, a clinical diagnosis, or a medical assessment.",
           "url": "https://dopabrain.com/attachment-style/",
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-26",
           "applicationCategory": "LifestyleApplication",
           "operatingSystem": "Any",
           "offers": {
@@ -186,7 +186,7 @@
           <span id="reflection-info-time" class="chip">About 3 min</span>
           <span id="reflection-info-storage" class="chip">Answers stay in this browser</span>
         </div>
-        <button id="start-btn" class="btn btn-primary" type="button">Start the private reflection</button>
+        <button id="start-btn" class="btn btn-primary" type="button">Start chatting</button>
         <aside id="reflection-boundary" class="evidence-boundary" aria-label="Important evidence note">
           Research tools such as the ECR-R use 36 items to measure attachment anxiety and avoidance. This 10-scenario activity is not the ECR-R, not a validated assessment, not a diagnosis, and not a prediction about your relationship.
         </aside>
@@ -232,6 +232,10 @@
         <h2 data-i18n="v2.counts">How your 10 replies split</h2>
         <ul id="result-counts" class="counts"></ul>
       </section>
+      <section class="letter-card" data-answer-reading>
+        <h2 data-i18n="v2.when.title">Which moments brought which reply</h2>
+        <div id="result-when"></div>
+      </section>
       <section class="letter-card">
         <h2 data-i18n="v2.need">What may sit underneath</h2>
         <p id="result-need"></p>
@@ -239,7 +243,7 @@
         <p id="result-say" class="say"></p>
         <button id="copy-say" class="btn btn-secondary" type="button" data-i18n="v2.copy">Copy this sentence</button>
         <h3 id="practice-heading">One small experiment</h3>
-        <p id="result-advice"></p>
+        <div id="result-advice"></div>
       </section>
       <section class="letter-card">
         <h2 id="pair-title" data-i18n="v2.pair">Compare with someone close to you</h2>
@@ -336,8 +340,8 @@
     </details>
   </section>
 
-  <script src="js/i18n.js?v=20261225w"></script>
-  <script src="js/app.js?v=20261225b"></script>
+  <script src="js/i18n.js?v=20261226a"></script>
+  <script src="js/app.js?v=20261226a"></script>
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}</script>
 </body>
 </html>

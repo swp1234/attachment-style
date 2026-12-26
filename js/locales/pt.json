@@ -279,7 +279,28 @@
       "vv": "Há paz, mas assuntos importantes podem ficar sem ser ditos. Reservem uma noite fixa para eles.",
       "vf": "Os dois podem se calar por motivos diferentes. Um breve “estou aqui, preciso até amanhã” ajuda.",
       "ff": "Vocês podem se aproximar e se afastar em turnos. Escolham uma coisa pequena para cumprir toda semana."
-    }
+    },
+    "when": {
+      "title": "Que momentos trouxeram cada resposta",
+      "warm": "Quando a mensagem era carinhosa",
+      "tense": "Quando algo não ia bem",
+      "spread": "Nenhum tipo se destacou. Você respondeu de um jeito diferente em cada situação.",
+      "scene": "Se você respondesse de novo a esta cena",
+      "sceneLead": "A sua resposta, ao lado de outra que diz isso de forma mais direta.",
+      "warmLooks": [
+        "Você recebeu o carinho como veio e também retribuiu.",
+        "Mesmo depois de uma mensagem carinhosa, você conferiu mais uma vez se era verdade e se estava tudo bem.",
+        "Você respondeu rápido e seguiu em frente. A outra pessoa talvez não saiba o quanto você gostou.",
+        "Você gostou, mas a hesitação chegou antes. Parte do que queria dizer pode não ter chegado."
+      ],
+      "tenseLooks": [
+        "Você não fugiu. Respondeu e abriu espaço para a outra pessoa falar.",
+        "Você pediu desculpas primeiro ou quis saber se havia raiva. O que aconteceu de fato pode ficar para depois.",
+        "Você encerrou o assunto logo ou voltou às suas coisas. Do outro lado, pode parecer uma porta fechada.",
+        "O medo de perder a relação apareceu nas suas respostas. Se você disser isso em voz alta, a outra pessoa pode saber."
+      ]
+    },
+    "start": "Começar a conversar"
   },
   "nextTests": {
     "hsp_test": {

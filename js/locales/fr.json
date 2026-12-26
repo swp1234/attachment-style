@@ -279,7 +279,28 @@
       "vv": "Tout reste paisible, mais l’important peut rester non dit. Réservez-lui une soirée fixe.",
       "vf": "Vous pouvez vous taire pour des raisons différentes. Un court « je suis là, laisse-moi jusqu’à demain » aide.",
       "ff": "Vous pouvez vous rapprocher et reculer à tour de rôle. Choisissez une petite chose à tenir chaque semaine."
-    }
+    },
+    "when": {
+      "title": "Quels moments ont amené quelle réponse",
+      "warm": "Quand le message était tendre",
+      "tense": "Quand quelque chose n’allait pas",
+      "spread": "Aucun type ne ressort. Vous avez répondu différemment selon la situation.",
+      "scene": "Si vous répondiez de nouveau à cette scène",
+      "sceneLead": "Votre réponse, à côté d’une autre qui le dit plus directement.",
+      "warmLooks": [
+        "Vous avez accueilli la tendresse telle quelle et vous en avez rendu.",
+        "Même après un message tendre, vous avez vérifié encore une fois si c’était vrai et si tout allait bien.",
+        "Vous avez répondu brièvement avant de passer à autre chose. L’autre ne sait peut-être pas à quel point cela vous a fait plaisir.",
+        "Cela vous a fait plaisir, mais l’hésitation est arrivée avant. Une partie de ce que vous vouliez dire n’est peut-être pas passée."
+      ],
+      "tenseLooks": [
+        "Vous n’avez pas évité le sujet. Vous avez répondu et laissé à l’autre la place de parler.",
+        "Vous avez commencé par des excuses ou vérifié si l’autre vous en voulait. Ce qui s’est vraiment passé peut alors attendre.",
+        "Vous avez vite clos le sujet ou repris vos occupations. Pour l’autre, cela peut ressembler à une porte fermée.",
+        "La peur de perdre la relation s’est glissée dans vos réponses. Si vous la dites à voix haute, l’autre peut en tenir compte."
+      ]
+    },
+    "start": "Commencer la discussion"
   },
   "nextTests": {
     "hsp_test": {

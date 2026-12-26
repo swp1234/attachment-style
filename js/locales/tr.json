@@ -279,7 +279,28 @@
       "vv": "Ortam huzurlu, ama önemli konular konuşulmadan kalabilir. Bunlar için sabit bir akşam ayırın.",
       "vf": "İkiniz de farklı nedenlerle susabilirsiniz. Kısa bir “buradayım, yarına kadar zaman ver” işe yarar.",
       "ff": "Sırayla yaklaşıp uzaklaşabilirsiniz. Her hafta birlikte tutacağınız küçük bir şey seçin."
-    }
+    },
+    "when": {
+      "title": "Hangi anda nasıl yanıt verdin",
+      "warm": "Mesaj sıcak olduğunda",
+      "tense": "Bir şeyler yolunda olmadığında",
+      "spread": "Öne çıkan tek bir tür yok. Her durumda farklı yanıt verdin.",
+      "scene": "Bu sahneye yeniden yanıt verseydin",
+      "sceneLead": "Senin yanıtın ve aynı durumda daha doğrudan bir yanıt.",
+      "warmLooks": [
+        "Sıcaklığı olduğu gibi kabul ettin ve karşılık verdin.",
+        "Sıcak bir mesajdan sonra bile gerçekten öyle mi, her şey yolunda mı diye bir kez daha sordun.",
+        "Kısa yanıt verip geçtin. Karşındaki ne kadar sevindiğini bilmiyor olabilir.",
+        "Sevindin ama tereddüt önce geldi. Söylemek istediğinin hepsi ulaşmamış olabilir."
+      ],
+      "tenseLooks": [
+        "Kaçınmadın. Yanıt verdin ve karşındakine konuşacak yer bıraktın.",
+        "Önce özür diledin ya da kızgın mı diye baktın. Asıl ne olduğu geride kalabilir.",
+        "Konuyu çabuk kapattın ya da kendi işine döndün. Karşı taraftan kapalı bir kapı gibi görünebilir.",
+        "Yanıtlarına ilişkiyi kaybetme kaygısı karıştı. Bu kaygıyı söylersen karşındaki de bilebilir."
+      ]
+    },
+    "start": "Mesajlaşmaya başla"
   },
   "nextTests": {
     "hsp_test": {

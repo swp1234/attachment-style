@@ -280,9 +280,8 @@
       setText('reflection-info-time', copy.infoTime);
       setText('reflection-info-storage', copy.infoStorage);
       setText('reflection-boundary', copy.boundary);
-      setText('start-btn', copy.start);
+      setText('start-btn', i18n.t('v2.start'));
       setText('result-label', copy.resultLabel);
-      setText('practice-heading', copy.practiceHeading);
       setText('result-boundary', copy.resultBoundary);
       setText('retake-btn', copy.retake);
       setText('about-toggle', copy.aboutToggle);
@@ -462,8 +461,9 @@
       setText('result-need', i18n.t('v2.needs.' + primary));
       setText('result-look', top().slice(0, 2).map(function (group) { return i18n.t('v2.looks.' + group); }).join(' '));
       setText('result-say', i18n.t('v2.says.' + primary));
-      setText('result-advice', copy.practice);
       renderCounts(count);
+      renderWhen();
+      renderScene(copy);
       renderPair();
       renderReplies();
     }
@@ -487,6 +487,43 @@
         if (openGroup === group) item.appendChild(el('p', 'count-text', i18n.t('v2.looks.' + group)));
         return item;
       }));
+    }
+
+    // Scenes with a kind message or an invitation, and scenes with a complaint, a worry or a wish for distance.
+    var WARM = [2, 3, 7, 9];
+    var TENSE = [0, 1, 4, 5, 6, 8];
+
+    function renderWhen() {
+      document.getElementById('result-when').replaceChildren.apply(document.getElementById('result-when'), [['warm', WARM], ['tense', TENSE]].map(function (part) {
+        var count = TYPES.map(function (_, group) { return part[1].filter(function (i) { return answers[i] === group; }).length; });
+        var most = Math.max.apply(null, count);
+        var leading = [0, 1, 2, 3].filter(function (group) { return count[group] === most; });
+        var box = el('div', 'when-part');
+        box.appendChild(el('h3', '', i18n.t('v2.when.' + part[0])));
+        box.appendChild(el('p', 'when-counts', [0, 1, 2, 3].filter(function (group) { return count[group]; })
+          .sort(function (x, y) { return count[y] - count[x]; })
+          .map(function (group) { return names()[group] + ' ' + count[group] + '/' + part[1].length; }).join(' · ')));
+        // Three or more kinds in a tie say nothing about the moment, so nothing is read into it.
+        (leading.length > 2 ? [i18n.t('v2.when.spread')] : leading.map(function (group) { return i18n.t('v2.when.' + part[0] + 'Looks.' + group); }))
+          .forEach(function (text) { box.appendChild(el('p', '', text)); });
+        return box;
+      }));
+    }
+
+    function sceneNodes(i) {
+      var steady = el('p', 'reply-steady');
+      steady.append(el('strong', '', i18n.t('v2.steady')), document.createTextNode(line(i, 'options.a')));
+      return [el('span', 'reply-context', line(i, 'context')), el('p', 'reply-them', line(i, 'partnerMsg')), el('p', 'reply-mine', line(i, 'options.' + KEYS[answers[i]]))].concat(answers[i] === 0 ? [] : [steady]);
+    }
+
+    // One of the person's own replies, from the group they chose most; the general exercise only when every reply was steady.
+    function renderScene(copy) {
+      var box = document.getElementById('result-advice');
+      var order = TENSE.concat(WARM).filter(function (i) { return answers[i] !== 0; });
+      var pick = order.filter(function (i) { return top().indexOf(answers[i]) >= 0; })[0];
+      if (pick === undefined) pick = order[0];
+      setText('practice-heading', pick === undefined ? copy.practiceHeading : i18n.t('v2.when.scene'));
+      box.replaceChildren.apply(box, pick === undefined ? [el('p', '', copy.practice)] : [el('p', '', i18n.t('v2.when.sceneLead'))].concat(sceneNodes(pick)));
     }
 
     function renderPair() {
@@ -513,12 +550,7 @@
       var box = document.getElementById('replies-list');
       box.replaceChildren.apply(box, answers.map(function (group, i) {
         var item = el('li');
-        item.append(el('span', 'reply-context', line(i, 'context')), el('p', 'reply-them', line(i, 'partnerMsg')), el('p', 'reply-mine', line(i, 'options.' + KEYS[group])));
-        if (group !== 0) {
-          var steady = el('p', 'reply-steady');
-          steady.append(el('strong', '', i18n.t('v2.steady')), document.createTextNode(line(i, 'options.a')));
-          item.appendChild(steady);
-        }
+        item.append.apply(item, sceneNodes(i));
         return item;
       }));
     }
